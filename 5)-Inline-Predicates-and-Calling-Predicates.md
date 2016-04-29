@@ -14,7 +14,7 @@ Multiple rules can be written inside an inline predicate just like normal predic
 
 An inline predicate will be queried with the variable to the left of the opening `{` as Input and the variable to the right of the closing `}` as Output.
 
-An inline predicate can be declared insided a list (i.e. just after a colon `:`). In that case, it is defined and numbered as normal, but does not get queried.
+An inline predicate can be declared inside a list (i.e. just after a colon `:`). In that case, it is defined and numbered as normal, but does not get queried.
 
 ##Calling Predicates
 
