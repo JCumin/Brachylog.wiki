@@ -29,4 +29,6 @@ In a rule definition, things get processed from left to right and each built-in 
 
      br.
 
-As said before, the Input is implicitely available at the beginnig of a rule. Thus, the built-in predicate `b - Behead ` will use the Input of the rule as its own input. There is no variable between `b` and `r - Reverse`, therefore an implicit one is used as output for `b`, and reused as input for `r`. `.` Represents the Output of the current rule and is here used as the output for `r`.
+As said before, the Input is implicitely available at the beginning of a rule. Thus, the built-in predicate `b - Behead ` will use the Input of the rule as its own input. There is no variable between `b` and `r - Reverse`, therefore an implicit one is used as output for `b`, and reused as input for `r`. `.` represents the Output of the current rule and is here used as the output for `r`. 
+
+Overall, this predicate will be satisfied if and only if an implicit variable can be unified with the Input minus its first element, and then the Output can be unified with the reverse of this implicit variable. This predicate will return `false`otherwise.
