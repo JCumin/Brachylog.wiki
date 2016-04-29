@@ -20,4 +20,4 @@ Strings are opened and closed with double quotes `"..."`. `\` will escape the fo
 
 Integers and floats are written using the numbers 0 to 9 as expected. The decimal separator is `.`. A floating point number must have at least one digit before and after the decimal separator.
 
-Negative numbers are written using an underscore `_` preceeding the number. This udnerscore is called the *low minus* in Brachylog.
+Negative numbers are written using an underscore `_` preceeding the number. This underscore is called the *low minus* in Brachylog.
