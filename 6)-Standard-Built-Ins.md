@@ -2,7 +2,7 @@
 
 Below are the standard built-in predicates of Brachylog. All of them have one Input and one Output, denoted respectively by `?` and `.` in each of the predicate's description.
 
-|Symbol|Name|Description|
+|Symbol|Name|               Description|
 |:----:|:--------------:|:----------------------------------------------------------------------------------------
 | a    | | 
 | b    | Behead | <ul><li>On lists: unifies `.` with `?` minus its first element</li><li>On strings: unifies `.` with `?` minus the first character</li><li>On numbers: unifies `.` with `?` minus its first digit</li></ul>
