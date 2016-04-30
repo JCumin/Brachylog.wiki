@@ -6,7 +6,7 @@ All string built-ins begin with a `@`.
 
 All string variables built-ins are composed of one `@` and an uppercase letter.
 
-|Symbol|Name|                                             Value|
+|Symbol|Name|                                           Value|
 |:----:|:--------------:|:----------------------------------------------------------------------------------------
 | `@A` | Alphabet | `"abcdefghijklmnopqrstuvwxyz"`
 | `@B` |  | 
