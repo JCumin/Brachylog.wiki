@@ -9,7 +9,7 @@ Below are the standard built-in predicates of Brachylog. All of them have one In
 | `c`    | Concatenate | 
 | `d`    | Duplicates | 
 | `e`    | Enumerate | <ul><li>`?` is a string: unifies `.` with a character of `?`. Backtracking on this predicate will produce each character of `?` from left to right</li><li>`?` is an integer: unifies `.` with a digit of `?`. Backtracking on this predicate will produce each digit of `?` from left to right</li><li>`?` is a list: unifies `.` with an element of `?`. Backtracking on this predicate will produce each element of `?` from left to right</li><li>`? = [I,J], I <= J`: unifies `.` with an integer between `I` and `J` (inclusive). Backtracking on this predicate will produce each integer between `I` and `J` from smallest to biggest</li><li>`? = [I,J], I > J`: unifies `.` with an integer between `I` and `J` (inclusive). Backtracking on this predicate will produce each integer between `I` and `J` from biggest to smallest</li></ul>
-| `f`    | Findall | 
+| `f`    | Findall | Unifies `.` with a list of all possible variable bindings which satisfy a predicate P with this binding as output. `?` is used as input for P, except for the last argument, which is either an integer corresponding to the number of P, or an inline predicate declaration directly.
 | `g`    |  | 
 | `h`    | Head | <ul><li>On lists: unifies `.` with the first element of `?`</li><li>On strings: unifies `.` with the first character of `?`</li><li>On numbers: unifies `.` with the first element of `?`</li></ul>
 | `i`    |  | 
