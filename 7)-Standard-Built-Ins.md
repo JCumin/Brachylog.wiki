@@ -33,11 +33,11 @@ Below are the standard built-in predicates of Brachylog. All of them have one In
 | `&`    | Call Predicate | 
 | `+`    | Plus | <ul><li>On one number: unifies `.` with the absolute value of `?` (or adds a constraint if it's an integer)</li><li>On integers: applies the constraint `. = A + B + ...`, where `? = [A:B:...]`</li><li>When one float is involved: does normal summing without constraints. Labelizes integers if needed</li></ul>
 | `-`    | Minus | <ul><li>On one number: unifies `.` with the negation of `?` (or adds a constraint if it's an integer)</li><li>On integers: applies the constraint `. = A - B`, where `? = [A:B]`</li><li>When one float is involved: does normal subtraction without constraints. Labelizes integers if needed</li></ul>
-| `*`    | Multiply | 
-| `/`    | Divide | 
-| `^`    | Power | 
-| `%`    | Modulus | 
-| `=`    | Equal | 
+| `*`    | Multiply | <ul><li>On integers: applies the constraint `. = A * B * ...`, where `? = [A:B:...]`</li><li>When one float is involved: does normal multiplication without constraints. Labelizes integers if needed</li></ul>
+| `/`    | Divide | <ul><li>On one number: unifies `.` with the inverse of `?`</li><li>On integers: applies the constraint `. = A // B`, where `? = [A:B]`</li><li>When one float is involved: does normal division without constraints. Labelizes integers if needed</li></ul>
+| `^`    | Power | <ul><li>On one number: unifies `.` with the exponential of `?`</li><li>On integers: applies the constraint `. = A ^ B`, where `? = [A:B]`</li><li>When one float is involved: does normal powering without constraints. Labelizes integers if needed</li></ul>
+| `%`    | Modulus | Unifies `.` with `A mod B` where `? = [A:B]`. Only works on integers.
+| `=`    | Equal | Labelizes `?` or the elements of `?` if it's a list. Unifies `.` with `?`.
 | `<`    | Less | 
 | `>`    | Greater | 
 | `<=`   | Less-equal | 
