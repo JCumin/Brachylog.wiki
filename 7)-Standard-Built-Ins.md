@@ -38,9 +38,9 @@ Below are the standard built-in predicates of Brachylog. All of them have one In
 | `^`    | Power | <ul><li>On one number: unifies `.` with the exponential of `?`</li><li>On integers: applies the constraint `. = A ^ B`, where `? = [A:B]`</li><li>When one float is involved: does normal powering without constraints. Labelizes integers if needed</li></ul>
 | `%`    | Modulus | Unifies `.` with `A mod B` where `? = [A:B]`. Only works on integers.
 | `=`    | Equal | Labelizes `?` or the elements of `?` if it's a list. Unifies `.` with `?`.
-| `<`    | Less | 
-| `>`    | Greater | 
-| `<=`   | Less-equal | 
-| `>=`   | Greater-equal | 
+| `<`    | Less | True if `? < .`. For integers, it adds a constraint. When one is an integer an the other is a float, this will labelize the integer.
+| `>`    | Greater | True if `? > .`. For integers, it adds a constraint. When one is an integer an the other is a float, this will labelize the integer.
+| `<=`   | Less-equal | True if `? <= .`. For integers, it adds a constraint. When one is an integer an the other is a float, this will labelize the integer.
+| `>=`   | Greater-equal | True if `? >= .`. For integers, it adds a constraint. When one is an integer an the other is a float, this will labelize the integer.
 
 
