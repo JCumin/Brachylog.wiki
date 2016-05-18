@@ -4,7 +4,7 @@ Below are the standard built-in predicates of Brachylog. All of them have one In
 
 |Symbol|Name|                                        Description|
 |:----:|:--------------:|:----------------------------------------------------------------------------------------
-| `a`    | | 
+| `a`    | Apply | Applies the last element of `?` (i.e. a predicate name) to each element of `?` but the last. If `?` contains only one element beside the predicate name, and it is a list, it will apply on each element of this list. `.` will be unified with the list of the outputs of the application of the predicate to each element.
 | `b`    | Behead | <ul><li>On lists: unifies `.` with `?` minus its first element</li><li>On strings: unifies `.` with `?` minus the first character</li><li>On numbers: unifies `.` with `?` minus its first digit</li></ul>
 | `c`    | Concatenate | 
 | `d`    | Duplicates | 
