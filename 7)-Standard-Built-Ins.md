@@ -31,8 +31,8 @@ Below are the standard built-in predicates of Brachylog. All of them have one In
 | `y`    |  |
 | `z`    |  | 
 | `&`    | Call Predicate | 
-| `+`    | Plus | 
-| `-`    | Minus | 
+| `+`    | Plus | <ul><li>On one number: unifies `.` with the absolute value of `?` (or adds a constraint if it's an integer)</li><li>On integers: applies the constraint `. = A + B + ...`, where `? = [A:B:...]`</li><li>When one float is involved: does normal summing without constraints. Labelizes integers if needed</li></ul>
+| `-`    | Minus | <ul><li>On one number: unifies `.` with the negation of `?` (or adds a constraint if it's an integer)</li><li>On integers: applies the constraint `. = A - B`, where `? = [A:B]`</li><li>When one float is involved: does normal subtraction without constraints. Labelizes integers if needed</li></ul>
 | `*`    | Multiply | 
 | `/`    | Divide | 
 | `^`    | Power | 
