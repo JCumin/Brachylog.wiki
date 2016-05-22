@@ -12,7 +12,7 @@ Below are the standard built-in predicates of Brachylog. All of them have one In
 | `f`    | Findall | Unifies `.` with a list of all possible variable bindings which satisfy a predicate P with this binding as output. `?` is used as input for P, except for the last argument, which is either an integer corresponding to the number of P, or an inline predicate declaration directly.
 | `g`    |  | 
 | `h`    | Head | <ul><li>On lists: unifies `.` with the first element of `?`</li><li>On strings: unifies `.` with the first character of `?`</li><li>On numbers: unifies `.` with the first element of `?`</li></ul>
-| `i`    |  | 
+| `i`    | Iterate | 
 | `j`    |  | 
 | `k`    |  | 
 | `l`    | Length | Unifies `.` with the length of `?` (number of elements / number of characters / number of digits). Can be used to unify `?` with a list of length `.`
