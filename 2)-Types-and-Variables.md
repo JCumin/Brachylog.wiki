@@ -2,7 +2,7 @@
 
 ##Variables
 
-Any uppercase latin letter is a variable identifier, initially not unified to anything. There is thus 26 available variable names. These variables and their possible values are not shared between rules.
+Any uppercase latin letter is a variable identifier, initially not unified to anything. There are thus 26 available variable names. These variables and their possible values are not shared between rules.
 
 Variable can be unified by using them as inputs or outputs to predicates or by direcly unifying them with other variables. For example, `IJ` will unify `I` with `J` (or fail if they cannot be unified).
 
