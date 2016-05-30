@@ -11,3 +11,5 @@ which will unify the Output with an even number between the Input and 100. Backt
 Variables with constraints that get in "contact" with floating point numbers (e.g. adding an integer to a float) will cause the constrained variable to get labeled before the operation.
 
 Floating point operations do not use CLPFD.
+
+You can force labelization of a variable using the built-in `=̀  - equals.
