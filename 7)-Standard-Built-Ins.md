@@ -30,7 +30,7 @@ Below are the standard built-in predicates of Brachylog. All of them have one In
 | `x`    | Xterminate | 
 | `y`    |  |
 | `z`    |  | 
-| `&`    | Call Predicate | Calls the `I`th predicate with `[Arg1,...,ArgN]` as input, assuming that `? = [Arg1,...,ArgN,I]`. If the last element of `?` is not an integer, then the current predicate is the recursively called. `.` Is unified with the output of that predicate call.
+| `&`    | Call Predicate | Calls the `I`th predicate with `[Arg1,...,ArgN]` as input, assuming that `? = [Arg1,...,ArgN,I]`. If the last element of `?` is not an integer, then the current predicate is recursively called. `.` Is unified with the output of that predicate call.
 | `+`    | Plus | <ul><li>On one number: unifies `.` with the absolute value of `?` (or adds a constraint if it's an integer)</li><li>On integers: applies the constraint `. = A + B + ...`, where `? = [A:B:...]`</li><li>When one float is involved: does normal summing without constraints. Labelizes integers if needed</li></ul>
 | `-`    | Minus | <ul><li>On one number: unifies `.` with the negation of `?` (or adds a constraint if it's an integer)</li><li>On integers: applies the constraint `. = A - B`, where `? = [A:B]`</li><li>When one float is involved: does normal subtraction without constraints. Labelizes integers if needed</li></ul>
 | `*`    | Multiply | <ul><li>On integers: applies the constraint `. = A * B * ...`, where `? = [A:B:...]`</li><li>When one float is involved: does normal multiplication without constraints. Labelizes integers if needed</li></ul>
