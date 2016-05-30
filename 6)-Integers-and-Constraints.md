@@ -12,4 +12,4 @@ Variables with constraints that get in "contact" with floating point numbers (e.
 
 Floating point operations do not use CLPFD.
 
-You can force labelization of a variable using the built-in `=̀  - equals.
+You can force labelization of a variable or a list of variables using the built-in `=` - equals.
