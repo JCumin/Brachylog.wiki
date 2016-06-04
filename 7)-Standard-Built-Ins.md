@@ -25,7 +25,7 @@ Below are the standard built-in predicates of Brachylog. All of them have one In
 | `s`    | Subset | Unifies `.` with a subset of `?` (elements / characters / digits). Only the subsets that have the same ordering as `?` are valid. Backtracking on this predicate will produce each one of those subsets exactly once
 | `t`    | Tail | <ul><li>On lists: unifies `.` with the last element of `?`</li><li>On strings: unifies `.` with the last character of `?`</li><li>On numbers: unifies `.` with the last digit of `?`</li></ul>
 | `u`    |  | 
-| `v`    |  | 
+| `v`    | Void | True if `?` is either `[]`, `""`, `0` or `0.0`. `.` is an anonymous variable which will unify with anything.
 | `w`    | Write | 
 | `x`    | Xterminate | 
 | `y`    |  |
