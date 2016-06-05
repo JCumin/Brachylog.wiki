@@ -69,14 +69,14 @@ All string predicates start with `@`
 | `@z` |  | 
 | `@0` |  | 
 | `@1` |  | 
-| `@2` | Dichotomize | `.` is a list of 2 elements of same length, which when concatenated result in `?`. If the length of `?` is not divideable by 2, then the last element will be bigger/smaller than the rest.
-| `@3` | Trichotomize | `.` is a list of 3 elements of same length, which when concatenated result in `?`. If the length of `?` is not divideable by 3, then the last element will be bigger/smaller than the rest.
-| `@4` | Tetrachotomize | `.` is a list of 4 elements of same length, which when concatenated result in `?`. If the length of `?` is not divideable by 4, then the last element will be bigger/smaller than the rest.
-| `@5` | Pentachotomize | `.` is a list of 5 elements of same length, which when concatenated result in `?`. If the length of `?` is not divideable by 5, then the last element will be bigger/smaller than the rest.
-| `@6` | Hexachotomize | `.` is a list of 6 elements of same length, which when concatenated result in `?`. If the length of `?` is not divideable by 6, then the last element will be bigger/smaller than the rest.
-| `@7` | Heptachotomize | `.` is a list of 7 elements of same length, which when concatenated result in `?`. If the length of `?` is not divideable by 7, then the last element will be bigger/smaller than the rest.
-| `@8` | Octachotomize | `.` is a list of 8 elements of same length, which when concatenated result in `?`. If the length of `?` is not divideable by 8, then the last element will be bigger/smaller than the rest.
-| `@9` | Enneachotomize | `.` is a list of 9 elements of same length, which when concatenated result in `?`. If the length of `?` is not divideable by 9, then the last element will be bigger/smaller than the rest.
+| `@2` | Dichotomize | `.` is a list of 2 elements of same length, which when concatenated result in `?`. If the length of `?` is not divisible by 2, then the last element will be bigger/smaller than the rest.
+| `@3` | Trichotomize | `.` is a list of 3 elements of same length, which when concatenated result in `?`. If the length of `?` is not divisible by 3, then the last element will be bigger/smaller than the rest.
+| `@4` | Tetrachotomize | `.` is a list of 4 elements of same length, which when concatenated result in `?`. If the length of `?` is not divisible by 4, then the last element will be bigger/smaller than the rest.
+| `@5` | Pentachotomize | `.` is a list of 5 elements of same length, which when concatenated result in `?`. If the length of `?` is not divisible by 5, then the last element will be bigger/smaller than the rest.
+| `@6` | Hexachotomize | `.` is a list of 6 elements of same length, which when concatenated result in `?`. If the length of `?` is not divisible by 6, then the last element will be bigger/smaller than the rest.
+| `@7` | Heptachotomize | `.` is a list of 7 elements of same length, which when concatenated result in `?`. If the length of `?` is not divisible by 7, then the last element will be bigger/smaller than the rest.
+| `@8` | Octachotomize | `.` is a list of 8 elements of same length, which when concatenated result in `?`. If the length of `?` is not divisible by 8, then the last element will be bigger/smaller than the rest.
+| `@9` | Enneachotomize | `.` is a list of 9 elements of same length, which when concatenated result in `?`. If the length of `?` is not divisible by 9, then the last element will be bigger/smaller than the rest.
 | `@+` |  | 
 | `@-` |  | 
 | `@*` |  | 
