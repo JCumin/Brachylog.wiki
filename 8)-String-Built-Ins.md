@@ -23,7 +23,7 @@ All string variables built-ins are composed of one `@` and an uppercase letter.
 | `@M` |  | 
 | `@N` | Line Break | `\n`
 | `@O` |  | 
-| `@P` |  | 
+| `@P` | Printable ASCII | ``" !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~"``
 | `@Q` | Quine | `"@Qw"` (Therefore, the program `@Qw` prints its own source code)
 | `@R` |  | 
 | `@S` | Space | `" "`
