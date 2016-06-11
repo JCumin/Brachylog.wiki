@@ -10,7 +10,7 @@ Below are the standard built-in predicates of Brachylog. All of them have one In
 | `d`    | Duplicates | Unifies `.` with `?` where only the first occurence of each element is kept. Works on lists, strings, numbers.
 | `e`    | Enumerate | <ul><li>`?` is a string: unifies `.` with a character of `?`. Backtracking on this predicate will produce each character of `?` from left to right</li><li>`?` is an integer: unifies `.` with a digit of `?`. Backtracking on this predicate will produce each digit of `?` from left to right</li><li>`?` is a list: unifies `.` with an element of `?`. Backtracking on this predicate will produce each element of `?` from left to right</li><li>`? = [I,J], I <= J`: unifies `.` with an integer between `I` and `J` (inclusive). Backtracking on this predicate will produce each integer between `I` and `J` from smallest to biggest</li><li>`? = [I,J], I > J`: unifies `.` with an integer between `I` and `J` (inclusive). Backtracking on this predicate will produce each integer between `I` and `J` from biggest to smallest</li></ul>
 | `f`    | Findall | Unifies `.` with a list of all possible variable bindings which satisfy a predicate P with this binding as output. `?` is used as input for P, except for the last argument, which is either an integer corresponding to the number of P, or an inline predicate declaration directly.
-| `g`    |  | 
+| `g`    | Group | Unify `.` with `[?]`
 | `h`    | Head | <ul><li>On lists: unifies `.` with the first element of `?`</li><li>On strings: unifies `.` with the first character of `?`</li><li>On numbers: unifies `.` with the first digit of `?`</li></ul>
 | `i`    | Iterate | `? = [Arg1,...,ArgN,I,Pred]`. Calls `Pred` with `[Arg1,...,ArgN]` as input. Then, calls `Pred` with the output of the previous call as input, etc. This is done `I` times, after which `.` is unified with the output of the last call of `Pred`.
 | `j`    |  | 
@@ -29,7 +29,7 @@ Below are the standard built-in predicates of Brachylog. All of them have one In
 | `w`    | Write | 
 | `x`    | Xterminate | 
 | `y`    |  |
-| `z`    |  | 
+| `z`    | Zip | 
 | `&`    | Call Predicate | Calls the `I`th predicate with `[Arg1,...,ArgN]` as input, assuming that `? = [Arg1,...,ArgN,I]`. If the last element of `?` is not an integer, then the current predicate is recursively called. `.` Is unified with the output of that predicate call.
 | `+`    | Plus | <ul><li>On one number: unifies `.` with the absolute value of `?` (or adds a constraint if it's an integer)</li><li>On integers: applies the constraint `. = A + B + ...`, where `? = [A:B:...]`</li><li>When one float is involved: does normal summing without constraints. Labelizes integers if needed</li></ul>
 | `-`    | Minus | <ul><li>On one number: unifies `.` with the negation of `?` (or adds a constraint if it's an integer)</li><li>On integers: applies the constraint `. = A - B`, where `? = [A:B]`</li><li>When one float is involved: does normal subtraction without constraints. Labelizes integers if needed</li></ul>
