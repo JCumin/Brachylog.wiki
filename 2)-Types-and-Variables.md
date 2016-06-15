@@ -14,7 +14,7 @@ Lists are noted in between square brackets `[...]` and elements of a list are se
 
 ##Strings
 
-Strings are opened and closed with double quotes `"..."`. `\` will escape the following character.
+Strings are opened and closed with double quotes `"..."`. `\` will escape double quotes.
 
 ##Integers and Floats
 
