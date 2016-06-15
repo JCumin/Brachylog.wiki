@@ -14,3 +14,12 @@ Let's decompose this piece of code:
     '(          Check that what is inside the parentheses cannot be true
        :I%0     True if the remainder of the Input divided by I is 0
      )
+
+For the record, the following (much shorter) program will also test the primality of its Input:
+
+    $pl1
+
+which works as such:
+
+    $p     Unify an implicit variable with the list of prime factors of the Input
+      l1   True if the length of that implicit variable is 1 (i.e. it has only one prime factor: itself)
