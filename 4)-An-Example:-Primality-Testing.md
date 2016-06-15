@@ -22,4 +22,4 @@ For the record, the following (much shorter) program will also test the primalit
 which works as such:
 
     $p     Unify an implicit variable with the list of prime factors of the Input
-      l1   True if the length of that implicit variable is 1 (i.e. it has only one prime factor: itself)
+      l1   True if the length of that implicit variable is 1
