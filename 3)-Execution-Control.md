@@ -37,5 +37,3 @@ True if the following assertion (a built-in predicate, or predicates contained i
 The next predicate will be called with the variable to its left as Output and the variable to its right as Input.
 
 For example, `l.` will unify the Output with the length of the Input, whereas `~l.` will unify the Output with a list of N elements, if Input = N.
-
-Some predicates (e.g. `w - Write` with its side-effect) will not work properly if reversed.
