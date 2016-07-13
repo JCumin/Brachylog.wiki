@@ -22,7 +22,11 @@ Parentheses are not used in arithmetic expressions.
 
 ##`!` - Cut
 
-Ignore all preceeding choice point, which will thus not get explored when backtracking is triggered. This is equivalent to Prolog's cut.
+Ignore all preceeding choice point, which will thus not get explored when backtracking is triggered. This is equivalent to [Prolog's cut (`!`)](http://www.swi-prolog.org/pldoc/doc_for?object=!/0).
+
+##`` ` `` - Soft cut
+
+Allows the construct ``<if>`<then>;<else>``. If `<if>` is true, then `<then>` is chosen and `<else>` is discarded, meaning you will at this point not reach `<else>` even when backtracking. You will however be able to backtrack on `<if>` and `<then>`. This is equivalent to [Prolog's soft cut (`*->`)](http://www.swi-prolog.org/pldoc/doc_for?object=(*-%3E)/2).
 
 ##`'` - Not Provable
 
