@@ -27,8 +27,8 @@ Brachylog, like Prolog, uses *unification* and *backtracking* as basic mechanism
 
 In a rule definition, things get processed from left to right and each built-in predicate will use the variable to its left as Input, and the variable to its right as Output. In Brachylog, logical conjunction (i.e. logical *and*) is *implicit* inside a rule definition. Unification is also implicit. To illustrate this, Let's examine this short Brachylog code containing only a main predicate, which unifies its Output with the reverse of its Input minus the first element:
 
-     br.
+     br
 
-As said before, the Input is implicitely available at the beginning of a rule. Thus, the built-in predicate `b - Behead ` will use the Input of the rule as its own input. There is no variable between `b` and `r - Reverse`, therefore an implicit one is used as output for `b`, and reused as input for `r`. `.` represents the Output of the current rule and is here used as the output for `r`. 
+As said before, the Input is implicitely available at the beginning of a rule. Thus, the built-in predicate `b - Behead ` will use the Input of the rule as its own input. There is no variable between `b` and `r - Reverse`, therefore an implicit one is used as output for `b`, and reused as input for `r`. The Output is implicitely the last variable of at the end of a rule, therefore `r` will use the Output of this rule as its own Output.
 
 Overall, this predicate will be satisfied if and only if an implicit variable can be unified with the Input minus its first element, and then the Output can be unified with the reverse of this implicit variable. This predicate will return `false`otherwise.
