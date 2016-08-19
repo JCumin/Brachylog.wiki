@@ -4,7 +4,7 @@
 
 Logical and is implicit in Brachylog. The comma is thus used mostly to *break implicit unification*.
 
-For instance, `42.` unifies both the Input and the Output with 42, whereas `,42.` will only unify the Output with 42.
+For instance, `42` unifies both the Input and the Output with 42, whereas `,42` will only unify the Output with 42.
 
 ##`;` - Logical *or*
 
@@ -36,4 +36,4 @@ True if the following assertion (a built-in predicate, or predicates contained i
 
 The next predicate will be called with the variable to its left as Output and the variable to its right as Input.
 
-For example, `l.` will unify the Output with the length of the Input, whereas `~l.` will unify the Output with a list of N elements, if Input = N.
+For example, `l` will unify the Output with the length of the Input, whereas `~l` will unify the Output with a list of N elements, if Input = N.
