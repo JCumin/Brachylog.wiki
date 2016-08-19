@@ -19,7 +19,7 @@ A new rule can be added to any predicate using the symbol `|`:
 
 Brachylog is built on Prolog, and as such rules in Brachylog behave as you would expect in Prolog. That is, if you query say predicate i, it will attempt to satisfy rule 0 of this predicate, and if unsuccessful attempt to satisfy rule 1 (if it exists), etc., until a rule is satisfied or none can be satisfied.
 
-Each predicate has two arguments: the *Input* and the *Output*. The Input is represented by `?` in the code, and the Output by `.`. At the beginning of each rule, the Input is implicitely the current variable.
+Each predicate has two arguments: the *Input* and the *Output*. The Input is represented by `?` in the code, and the Output by `.`. At the beginning of each rule, the Input is implicitely the current variable. At the end of each rule, the Output is implicitely here too.
 
 ##Syntax and our first Brachylog program
 
