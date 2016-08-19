@@ -4,7 +4,7 @@ By default, and unlike Prolog, all integer operations use the [Constraint Logic 
 
 This allows for instance to write something like this (`$r` being square root):
 
-    $r
+    ,25$r
 
 which makes it so that the Output is either `5` or `-5`, without assigning it a value yet.
 
