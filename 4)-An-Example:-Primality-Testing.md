@@ -23,3 +23,9 @@ which works as such:
 
     $p     Unify an implicit variable with the list of prime factors of the Input
       l1   True if the length of that implicit variable is 1
+
+The shortest program to test primality is the following:
+
+    #p
+
+`#p` is a built-in constraint predicate which constrains its Input = Output to be a prime number. If its Input is ground, it will obviously only succeed if the Input is a prime number.
