@@ -22,3 +22,15 @@
         '(     )        <i>The clause in parentheses is not provable:</i>  
           :I=             <i>Assign a value to I that fits its constraints</i>
              %0           <i>Input mod I = 0</i></pre>
+
+
+##`"Hello, World!"`
+
+[<pre>@Hw</pre>](http://brachylog.tryitonline.net/#code=QEh3&input=)
+
+[<pre>"Hello, World!"w</pre>](http://brachylog.tryitonline.net/#code=IkhlbGxvLCBXb3JsZCEidw&input=)
+
+
+###Explanation
+
+`w` is the built-in predicate `Write` which prints its Input to `STDOUT`. `@H` and `"Hello, World!"` are both the string `Hello, World!`.
