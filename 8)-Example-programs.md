@@ -1,0 +1,24 @@
+#Example programs
+
+##Prime checking
+
+[<pre>#p</pre>](http://brachylog.tryitonline.net/#code=I3A&input=MTM)
+
+[<pre>$pl1</pre>](http://brachylog.tryitonline.net/#code=JHBsMQ&input=MTM)
+
+[<pre>2;1\<I\<?'(:I=%0)</pre>](http://brachylog.tryitonline.net/#code=MjsxPEk8PycoOkk9JTAp&input=MTM)
+
+###Explanation
+
+<pre>#p                      <i>Input is a prime number<i></pre>
+
+
+<pre>$p                      <i>The prime factorization of the Input…</i>
+  l1                    <i>…has length 1</i></pre>
+
+<pre>2                       <i>Input = 2</i>
+  ;                     <i>Or</i>
+   1&lt;I&lt;?                <i>1 &lt; I &lt; Input</i>
+        '(     )        <i>The clause in parentheses is not provable:</i>  
+          :I=             <i>Assign a value to I that fits its constraints</i>
+             %0           <i>Input mod I = 0</i></pre>
