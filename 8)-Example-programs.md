@@ -34,3 +34,9 @@
 ###Explanation
 
 `w` is the built-in predicate `Write` which prints its Input to `STDOUT`. `@H` and `"Hello, World!"` are both the string `Hello, World!`.
+
+##Quine
+
+[<pre>@Qw</pre>](http://brachylog.tryitonline.net/#code=QFF3&input=)
+
+[<pre>"~c~s~cS:[34:S:34]rw"S:[34:S:34]rw</pre>](http://brachylog.tryitonline.net/#code=In5jfnN-Y1M6WzM0OlM6MzRdcnciUzpbMzQ6UzozNF1ydw&input=)
