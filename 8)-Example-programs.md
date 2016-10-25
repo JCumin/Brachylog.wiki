@@ -40,3 +40,12 @@
 [<pre>@Qw</pre>](http://brachylog.tryitonline.net/#code=QFF3&input=)
 
 [<pre>"~c~s~cS:[34:S:34]rw"S:[34:S:34]rw</pre>](http://brachylog.tryitonline.net/#code=In5jfnN-Y1M6WzM0OlM6MzRdcnciUzpbMzQ6UzozNF1ydw&input=)
+
+##Palindromization
+
+[<pre>:Lc.r</pre>](http://brachylog.tryitonline.net/#code=OkxjLnI&input=IlRlc3Qi&args=Wg)
+
+###Explanation
+
+<pre>:Lc.       Output is the result of concatenating the Input and a variable L
+    .r     Reversing the Output results in the Output</pre>
