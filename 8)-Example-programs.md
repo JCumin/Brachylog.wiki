@@ -48,7 +48,7 @@
 ###Explanation
 
 <pre>:Lc.       Output is the result of concatenating the Input and a variable L
-    .r     Reversing the Output results in the Output</pre>
+   .r      Reversing the Output results in the Output</pre>
 
 ##Factor couples
 
