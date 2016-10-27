@@ -49,3 +49,18 @@
 
 <pre>:Lc.       Output is the result of concatenating the Input and a variable L
     .r     Reversing the Output results in the Output</pre>
+
+##Factor couples
+
+[<pre>:1f
+,A:B.>=*?,.=</pre>](http://brachylog.tryitonline.net/#code=OjFmCixBOkIuPj0qPywuPQ&input=MTI&args=Wg)
+
+###Explanation
+
+<pre>:1f                Find all valid outputs of predicate 1 (see below)
+
+                   Predicate 1:
+,A:B.                Output = [A, B]
+     >=              A >= B
+       *?            A * B = Input
+         ,.=         Assign integer values to A and B which match those constraints</pre>
