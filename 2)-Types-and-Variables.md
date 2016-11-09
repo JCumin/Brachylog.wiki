@@ -6,7 +6,7 @@ Any uppercase latin letter is a variable identifier, initially not unified to an
 
 `?` and `.` are special variables which are the Input and the Output of the current rule they are in.
 
-Variable can be unified by using them as inputs or outputs to predicates or by direcly unifying them with other variables. For example, `IJ` will unify `I` with `J` (or fail if they cannot be unified).
+Variables can be unified by using them as inputs or outputs to predicates or by direcly unifying them with other variables. For example, `IJ` will unify `I` with `J` (or fail if they cannot be unified).
 
 ##Lists
 
