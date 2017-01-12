@@ -1,4 +1,5 @@
 This is work-in-progress. Unused for now (and might never be used).
+
 All symbols should ideally work in the DejaVu Sans Mono font.
 
    |\_0|\_1|\_2|\_3|\_4|\_5|\_6|\_7|\_8|\_9|\_A|\_B|\_C|\_D|\_E|\_F
