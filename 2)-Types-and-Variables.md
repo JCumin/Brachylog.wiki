@@ -10,7 +10,7 @@ Variables can be unified by using them as inputs or outputs to predicates or by 
 
 ##Lists
 
-Lists are noted in between square brackets `[...]` and elements of a list are separated using `:`. One can also construct a list using `:`. For example, `:2:3.` will unify the Output with the list `[Input:2:3]`. However, `2:3` will not unify the Input with the list `[2:3]` ; it will instead unify the Input with 2 and then construct the list `[2:3]` (`[2:3]` would have unified the Input with `[2:3]`). 
+Lists are noted in between square brackets `[...]` and elements of a list are separated using `,`. One can also construct a list using `:`. For example, `:2:3.` will unify the Output with the list `[Input,2,3]`. However, `2,3` will not unify the Input with the list `[2,3]` ; it will instead unify the Input with `2` and then construct the list `[2,3]` (`[2,3]` would have unified the Input with `[2,3]`). 
 
 `[]` denotes the empty list.
 
