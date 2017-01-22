@@ -18,6 +18,6 @@ An inline predicate can be declared inside a list (i.e. just after a colon `:`).
 
 ##Calling Predicates
 
-The main predicate is the one you query to run your program. To call other predicates, you must use the built-in predicate `& - Call predicate`, which takes as Input a list containing your arguments and the number of the predicate you want to call in the last position. If the last element cannot be used as a predicate number, then this will call the predicate you are currently in.
+The main predicate is the one you query to run your program. To call other predicates, you must use the built-in predicate `↰ - Call predicate`. The subscript of `↰` is the number of the predicate you want to call (default: recursive call).
 
-The output of the predicate you called will be unified with the output of `&`.
+The output of the predicate you called will be unified with the output of `↰`.
