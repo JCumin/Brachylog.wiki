@@ -40,7 +40,7 @@
 | `\` | Transpose | Default = 0 | `. = ?ᵀ`
 | `^` | Power | Default = 0 <br> `I` | `? = [A,B]`, `. = A^B` <br> `. = ?^I`
 | `a` |  | Default |  
-| `b` | Behead | Default <br> 1 <br> 2 | 
+| `b` | Behead | Default = 1 <br> `I` | `. = ?` minus the head <br> `. = ?` minus the first `I` elements
 | `c` | Concatenate | Default <br> 1 <br> 2 | 
 | `d` | Duplicates | Default <br> 1 <br> 2 | 
 | `e` |  | Default | 
