@@ -1,3 +1,11 @@
+Variables and constants are denoted with dotted uppercase letters (with exceptions `π` and `φ`), to match the fact that uppercase latin letters are free variables identifier.
+
+Letters with a dot below are string constants.
+
+Letters with a dot above are preconstrained variables.
+
+##List of built-in variables and constants
+
 |Symbol|Name|                      Value|
 |:----:|:--------------:|:----------------------------------------------------------------------------------------|
 | `Ạ` | Alphabet | `"abcdefghijklmnopqrstuvwxyz"`
