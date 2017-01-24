@@ -13,7 +13,7 @@
 | `↑` |  | Default |  
 | `↓` |  | Default |  
 | `↰` | Call predicate | Default <br> `I` | Call the current predicate recursively <br> Call the `I`th predicate
-| `↺` | Circular permute<br>counterclockwise | Default <br> 1 <br> 2 |  
+| `↺` | Circular permute<br>counterclockwise | Default = 1 <br> `I` | Circular permute counterclockwise <br> Circular permute counterclockwise `I` times  
 | `↻` | Circular permute<br>clockwise | Default <br> 1 <br> 2 |  
 | `√` | Root | Default <br> 1 <br> 2 |  
 | `⌉` | Ceil | Default <br> 1 <br> 2 |  
