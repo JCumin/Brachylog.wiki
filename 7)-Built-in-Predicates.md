@@ -31,76 +31,76 @@
 | `%` | Modulo | Default = 0 <br> `I` | `? = [A,B]`, `. = A mod B` <br> `. = ? mod I`
 | `&` |  | Default | 
 | `*` | Exp | Default = 0 <br> 1 <br> 2 <br> 3 <br> 4 <br> 5 <br> 6 <br> 7 <br> 8 <br> 9 <br> 10 <br> 11 <br> 12 <br> 13| `. = exp(?)` <br> `. = ln(?)` <br> `. = cos(?)` <br> `. = sin(?)` <br> `. = tan(?)` <br> `. = arccos(?)` <br> `. = arcsin(?)` <br> `. = arctan(?)` <br> `. = cosh(?)` <br> `. = sinh(?)` <br> `. = tanh(?)` <br> `. = arcosh(?)` <br> `. = arsinh(?)` <br> `. = artanh(?)`
-| `+` | Plus | Default <br> 1 <br> 2 |  
-| `-` | Minus | Default <br> 1 <br> 2 |  
-| `/` | Divide | Default <br> 1 <br> 2 |  
-| `<` | Less | Default <br> 1 <br> 2 |  
-| `=` | Equal | Default <br> 1 <br> 2 |  
-| `>` | Greater | Default <br> 1 <br> 2 |  
-| `\` | Transpose | Default <br> 1 <br> 2 |  
-| `^` | Power | Default <br> 1 <br> 2 |  
-| `a` |  | Default <br> 1 <br> 2 |  
+| `+` | Plus | Default = 0 <br> `I` | `.` is the sum of elements of `?` <br> `. = ? + I`
+| `-` | Minus | Default = 0 <br> `I` | `.` is the difference of elements of `?` <br> `. = ? - I`
+| `/` | Divide | Default = 0 <br> `I` | `? = [A,B]`, `. = A/B` <br> `. = ?/I`
+| `<` | Less | Default = 0 <br> 1 | `? < .` <br> `?` is an increasing list
+| `=` | Equal |Default = 0 | All elements of `?` are equal
+| `>` | Greater | Default = 0 <br> 1 | `? > .` <br> `?` is a decreasing list
+| `\` | Transpose | Default = 0 | `. = ?ᵀ`
+| `^` | Power | Default = 0 <br> `I` | `? = [A,B]`, `. = A^B` <br> `. = ?^I`
+| `a` |  | Default |  
 | `b` | Behead | Default <br> 1 <br> 2 | 
 | `c` | Concatenate | Default <br> 1 <br> 2 | 
 | `d` | Duplicates | Default <br> 1 <br> 2 | 
-| `e` |  | Default <br> 1 <br> 2 | 
-| `f` |  | Default <br> 1 <br> 2 | 
+| `e` |  | Default | 
+| `f` |  | Default | 
 | `g` | Group | Default <br> 1 <br> 2 | 
 | `h` | Head | Default <br> 1 <br> 2 | 
-| `i` |  | Default <br> 1 <br> 2 | 
+| `i` |  | Default | 
 | `j` | Juxtapose | Default <br> 1 <br> 2 | 
 | `k` | Knife | Default <br> 1 <br> 2 | 
 | `l` | Length | Default <br> 1 <br> 2 | 
-| `m` |  | Default <br> 1 <br> 2 | 
-| `n` |  | Default <br> 1 <br> 2 | 
+| `m` |  | Default | 
+| `n` |  | Default | 
 | `o` | Order | Default <br> 1 <br> 2 | 
 | `p` | Permute | Default <br> 1 <br> 2 | 
-| `q` |  | Default <br> 1 <br> 2 | 
-| `r` |  | Default <br> 1 <br> 2 | 
+| `q` |  | Default | 
+| `r` |  | Default | 
 | `s` | Substring | Default <br> 1 <br> 2 | 
 | `t` | Tail | Default <br> 1 <br> 2 | 
-| `u` |  | Default <br> 1 <br> 2 | 
-| `v` |  | Default <br> 1 <br> 2 | 
+| `u` |  | Default | 
+| `v` |  | Default | 
 | `w` | Write | Default <br> 1 <br> 2 | 
 | `x` | Xterminate | Default <br> 1 <br> 2 | 
-| `y` |  | Default <br> 1 <br> 2 | 
+| `y` |  | Default | 
 | `z` | Zip | Default <br> 1 <br> 2 | 
 | `ạ` | To codes | Default <br> 1 <br> 2 | 
 | `ḅ` | Blocks | Default <br> 1 <br> 2 | 
 | `ḍ` | Dichotomize | Default <br> 1 <br> 2 | 
 | `ẹ` | Elements | Default <br> 1 <br> 2 | 
-| `ḥ` |  | Default <br> 1 <br> 2 | 
+| `ḥ` |  | Default | 
 | `ị` | To number | Default <br> 1 <br> 2 | 
-| `ḳ` |  | Default <br> 1 <br> 2 | 
+| `ḳ` |  | Default | 
 | `ḷ` | Lowercase | Default <br> 1 <br> 2 | 
-| `ṃ` |  | Default <br> 1 <br> 2 | 
+| `ṃ` |  | Default | 
 | `ṇ` | Split lines | Default <br> 1 <br> 2 | 
-| `ọ` |  | Default <br> 1 <br> 2 | 
+| `ọ` |  | Default | 
 | `ṛ` | Random element | Default <br> 1 <br> 2 | 
 | `ṣ` | Shuffle | Default <br> 1 <br> 2 | 
-| `ṭ` |  | Default <br> 1 <br> 2 | 
+| `ṭ` |  | Default | 
 | `ụ` | Uppercase | Default <br> 1 <br> 2 | 
-| `ṿ` |  | Default <br> 1 <br> 2 | 
+| `ṿ` |  | Default | 
 | `ẉ` | Writeln | Default <br> 1 <br> 2 | 
-| `ỵ` |  | Default <br> 1 <br> 2 | 
-| `ẓ` |  | Default <br> 1 <br> 2 | 
+| `ỵ` |  | Default | 
+| `ẓ` |  | Default | 
 | `ȧ` | Absolute value | Default <br> 1 <br> 2 | 
 | `ḃ` | Base | Default <br> 1 <br> 2 | 
 | `ċ` | Coerce | Default <br> 1 <br> 2 | 
 | `ḋ` | Prime decomposition | Default <br> 1 <br> 2 | 
-| `ė` |  | Default <br> 1 <br> 2 | 
+| `ė` |  | Default | 
 | `ḟ` | Factorial | Default <br> 1 <br> 2 | 
-| `ġ` |  | Default <br> 1 <br> 2 | 
-| `ḣ` |  | Default <br> 1 <br> 2 | 
-| `ṁ` |  | Default <br> 1 <br> 2 | 
+| `ġ` |  | Default | 
+| `ḣ` |  | Default | 
+| `ṁ` |  | Default | 
 | `ṅ` | Negate | Default <br> 1 <br> 2 | 
-| `ȯ` |  | Default <br> 1 <br> 2 | 
+| `ȯ` |  | Default | 
 | `ṗ` | Prime | Default <br> 1 <br> 2 | 
 | `ṙ` | Random number | Default <br> 1 <br> 2 | 
 | `ṡ` | To string | Default <br> 1 <br> 2 | 
-| `ṫ` |  | Default <br> 1 <br> 2 | 
-| `ẇ` |  | Default <br> 1 <br> 2 | 
-| `ẋ` |  | Default <br> 1 <br> 2 | 
-| `ẏ` |  | Default <br> 1 <br> 2 | 
-| `ż` |  | Default <br> 1 <br> 2 |
+| `ṫ` |  | Default | 
+| `ẇ` |  | Default | 
+| `ẋ` |  | Default | 
+| `ẏ` |  | Default | 
+| `ż` |  | Default |
 | `≜` | Label | Default <br> 1 <br> 2 | 
