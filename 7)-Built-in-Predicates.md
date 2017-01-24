@@ -1,4 +1,12 @@
+All built-in predicates act like user-defined predicates as described in the previous section: they have one Input variable and one Output variable. However, built-in predicates also have a *subscript*, which is an additional parameter which can change the behavior of the predicate.
 
+For example, the built-in predicate `+`, by default, applies the constraint that the sum of the elements of `?` must result in `.`. In that case, the input is necessarily a list. However, the built-in predicate `+₁`, with subscript `₁`, applies the constraint that `? + 1 = .` (i.e. incrementation).
+
+It is possible to indicate that a value of `?` must be used as a subscript for the predicate, using `₍` and `₎` (*first* and *last*). For example, in `["test",2]∋₎`, `2` (the last  element of the Input) will be used as subscript for `∋`.
+
+A lack of subscript means that the predicate uses its default behavior (which may be the same as the behavior for a specific subscript, see the list below).
+
+##List of built-in predicates
 
 |Symbol|Name|Subscript|                      Description|
 |:----:|:--------------:|:------:|:----------------------------------------------------------------------------------------|
