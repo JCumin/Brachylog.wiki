@@ -14,7 +14,7 @@
 | `ʲ` |  | Default | 
 | `ᵏ` |  | Default | 
 | `ˡ` |  | Default = 0 <br> 1 | 
-| `ᵐ` |  | Default = 1 <br> `I` | Apply the predicate to each element of `?` <br> `I` levels of mapping
+| `ᵐ` |  | Default = 1 <br> `I` | Map the predicate to each element of `?` <br> Nested map `I` times on `?`
 | `ⁿ` |  | Default | 
 | `ᵒ` |  | Default | 
 | `ᵖ` |  | Default | 
