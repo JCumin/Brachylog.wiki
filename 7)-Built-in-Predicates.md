@@ -67,7 +67,7 @@
 | `z` | Zip | Default = 0 | `.` is elements of `?` zipped together
 | `ạ` | To codes | Default | `.` is the list of char codes of string `?`
 | `ḅ` | Blocks | Default | `.` concatenated is `?`. All elements  of elements of `.` are equal 
-| `ḍ` | Dichotomize | Default <br> 1 <br> 2 | 
+| `ḍ` | Dichotomize | Default = 2 <br> `I` | `.` is `?` splitted in half <br> `.` is `?` splitted in `I` equal parts
 | `ẹ` | Elements | Default <br> 1 <br> 2 | 
 | `ḥ` |  | Default | 
 | `ị` | To number | Default <br> 1 <br> 2 | 
