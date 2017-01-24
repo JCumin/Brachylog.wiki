@@ -20,9 +20,9 @@
 | `⌋` | Floor | Default = 0 <br> 1 | `.` is the min of `?` <br> `. = floor(?)`
 | `⟦` | Range ascending | Default = 0 <br> 1 <br> 2 | `. = [0, …, ?]` <br> `. = [1, …, ?]` <br> `. = [?⌋, ?⌉]`
 | `⟧` | Range descending | Default = 0 <br> 1 <br> 2 | `. = [?, …, 0]` <br> `. = [?, …, 1]` <br> `. = [?⌉, ?⌋]``  
-| `ℕ` | Natural integer | Default = 0 | `? = .` is an integer greater or equal to 0
-| `ℤ` | Integer | Default <br> 1 <br> 2 |  
-| `ℝ` | Float | Default <br> 1 <br> 2 |  
+| `ℕ` | Natural integer | Default = 0 <br> | `? = . ≥ 0` <br> `? = . ≥ I`
+| `ℤ` | Integer | Default <br> `I` | `? = .` is any integer <br> `? = . ≤ -I`
+| `ℝ` | Float | Default <br> `I` | `? = .` is a float <br> Convert `?` from in to float `.`
 | `∅` | Empty | Default <br> 1 <br> 2 |  
 | `≠` | Different | Default <br> 1 <br> 2 |  
 | `≡` |  | Default <br> 1 <br> 2 |  
