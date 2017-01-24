@@ -16,7 +16,7 @@
 | `ˡ` | Left fold | Default | *Not implemented*
 | `ᵐ` | Map | Default = 1 <br> `I` | Map the predicate to each element of `?` <br> Nested map `I` times on `?`
 | `ⁿ` |  | Default | 
-| `ᵒ` |  | Default | 
+| `ᵒ` | Order by | Default | *Not implemented*
 | `ᵖ` |  | Default | 
 | `ʳ` | Right fold | Default | *Not implemented*
 | `ˢ` | Select | Default | *Not implemented*
