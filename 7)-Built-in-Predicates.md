@@ -27,10 +27,10 @@
 | `≠` | Different | Default | All elements of `? = .` are different
 | `≡` |  | Default | 
 | `÷` | Integer division | Default = 0 <br> `I` | `? = [A,B]`, `. = floor(A/B)` <br> `. = floor(?/I)` 
-| `×` | Multiply | Default <br> 1 <br> 2 |  
-| `%` | Modulo | Default <br> 1 <br> 2 |  
-| `&` |  | Default <br> 1 <br> 2 |  
-| `*` | Exp | Default <br> 1 <br> 2 |  
+| `×` | Multiply | Default = 0 <br> `I` | `.` is the product of element of `?` <br> `. = ? × I`
+| `%` | Modulo | Default = 0 <br> `I` | `? = [A,B]`, `. = A mod B` <br> `. = ? mod I`
+| `&` |  | Default | 
+| `*` | Exp | Default = 0 <br> 1 <br> 2 <br> 3 <br> 4 <br> 5 <br> 6 <br> 7 <br> 8 <br> 9 <br> 10 <br> 11 <br> 12 <br> 13| `. = exp(?)` <br> `. = ln(?)` <br> `. = cos(?)` <br> `. = sin(?)` <br> `. = tan(?)` <br> `. = arccos(?)` <br> `. = arcsin(?)` <br> `. = arctan(?)` <br> `. = cosh(?)` <br> `. = sinh(?)` <br> `. = tanh(?)` <br> `. = arcosh(?)` <br> `. = arsinh(?)` <br> `. = artanh(?)`
 | `+` | Plus | Default <br> 1 <br> 2 |  
 | `-` | Minus | Default <br> 1 <br> 2 |  
 | `/` | Divide | Default <br> 1 <br> 2 |  
