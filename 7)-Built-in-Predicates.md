@@ -64,9 +64,9 @@
 | `w` | Write | Default = 0 <br> 1 | Write `?` to `STDOUT`. `.` ignored <br> `? = [A,B]`, write `A` with [format](http://www.swi-prolog.org/pldoc/man?predicate=format/2) `B`
 | `x` | Xterminate | Default = 0 | `? = [H|T]`, `.` is `H` with elements of `T` removed
 | `y` |  | Default | 
-| `z` | Zip | Default <br> 1 <br> 2 | 
-| `ạ` | To codes | Default <br> 1 <br> 2 | 
-| `ḅ` | Blocks | Default <br> 1 <br> 2 | 
+| `z` | Zip | Default = 0 | `.` is elements of `?` zipped together
+| `ạ` | To codes | Default | `.` is the list of char codes of string `?`
+| `ḅ` | Blocks | Default | `.` concatenated is `?`. All elements  of elements of `.` are equal 
 | `ḍ` | Dichotomize | Default <br> 1 <br> 2 | 
 | `ẹ` | Elements | Default <br> 1 <br> 2 | 
 | `ḥ` |  | Default | 
