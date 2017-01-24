@@ -4,15 +4,15 @@
 |:----:|:--------------:|:------:|:----------------------------------------------------------------------------------------|
 | `≤` | Less-equal | Default = 0 <br> 1 | `? ≤ .` <br> `?` is a non-decreasing list
 | `≥` | Greater-equal | Default = 0 <br> 1 | `? ≥ .` <br> `?` is a non-increasing list
-| `∈` | Contains | Default <br> `I` | 
+| `∈` | Contains | Default <br> `I` | `.` contains `?` <br> `.` contains `?` at index `I`
 | `∋` | In | Default <br> `I` | `.` is an element of `?` <br> `.` is the `I`th element of `?`
-| `⊆` | Superset | Default <br> 1 <br> 2 |  
-| `⊇` | Subset | Default <br> 1 <br> 2 |  
-| `↔` | Reverse | Default <br> 1 <br> 2 |  
-| `↕` |  | Default <br> 1 <br> 2 |  
-| `↑` |  | Default <br> 1 <br> 2 |  
-| `↓` |  | Default <br> 1 <br> 2 |  
-| `↰` | Call predicate | Default <br> 1 <br> 2 |  
+| `⊆` | Superset | Default = 0 | `?` is an ordered subset of `.`
+| `⊇` | Subset | Default = 0 | `.` is an ordered subset of `?`
+| `↔` | Reverse | Default = 0 | `.` is the reverse of `?`
+| `↕` |  | Default |  
+| `↑` |  | Default |  
+| `↓` |  | Default |  
+| `↰` | Call predicate | Default <br> `I` | Call the current predicate recursively <br> Call the `I`th predicate
 | `↺` | Circular permute<br>counterclockwise | Default <br> 1 <br> 2 |  
 | `↻` | Circular permute<br>clockwise | Default <br> 1 <br> 2 |  
 | `√` | Root | Default <br> 1 <br> 2 |  
