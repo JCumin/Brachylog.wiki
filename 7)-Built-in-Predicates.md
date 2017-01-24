@@ -24,9 +24,9 @@
 | `ℤ` | Integer | Default <br> `I` | `? = .` is any integer <br> `? = . ≤ -I`
 | `ℝ` | Float | Default <br> `I` | `? = .` is a float <br> Convert `?` from int to float `.`
 | `∅` | Empty | Default | `? = [] ∨ "" ∨ 0 ∨ 0.0`. `.` ignored
-| `≠` | Different | Default <br> 1 <br> 2 |  
-| `≡` |  | Default <br> 1 <br> 2 |  
-| `÷` | Integer division | Default <br> 1 <br> 2 |  
+| `≠` | Different | Default | All elements of `? = .` are different
+| `≡` |  | Default | 
+| `÷` | Integer division | Default = 0 <br> `I` | `? = [A,B]`, `. = floor(A/B)` <br> `. = floor(?/I)` 
 | `×` | Multiply | Default <br> 1 <br> 2 |  
 | `%` | Modulo | Default <br> 1 <br> 2 |  
 | `&` |  | Default <br> 1 <br> 2 |  
