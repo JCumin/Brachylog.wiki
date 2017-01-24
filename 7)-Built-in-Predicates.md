@@ -42,13 +42,13 @@
 | `a` |  | Default |  
 | `b` | Behead | Default = 1 <br> `I` | `. = ?` minus the head <br> `. = ?` minus the first `I` elements
 | `c` | Concatenate | Default = 0 <br> `I` | Concatenate `?` into `.` <br> Concatenate `?` into `.`, `length(?) = I`
-| `d` | Duplicates | Default <br> 1 <br> 2 | 
+| `d` | Duplicates | Default = 0 | `.` is `?` without duplicates
 | `e` |  | Default | 
 | `f` |  | Default | 
-| `g` | Group | Default <br> 1 <br> 2 | 
-| `h` | Head | Default <br> 1 <br> 2 | 
+| `g` | Group | Default = `1` <br> `I` | `. = [?]` <br> `. = […[?]…]` (nested `I` times)
+| `h` | Head | Default = `1` | `.` is the first element of `?`
 | `i` |  | Default | 
-| `j` | Juxtapose | Default <br> 1 <br> 2 | 
+| `j` | Juxtapose | Default = 2 <br> `I` | `.` is `?` concatenated with `?` <br> `.` is `?` concatenated `I` times
 | `k` | Knife | Default <br> 1 <br> 2 | 
 | `l` | Length | Default <br> 1 <br> 2 | 
 | `m` |  | Default | 
