@@ -18,7 +18,7 @@
 | `√` | Root | Default = 2 <br> `I` | Square root <br> `I`th root
 | `⌉` | Ceil | Default = 0 <br> 1 | `.` is the max of `?` <br> `. = ceil(?)`
 | `⌋` | Floor | Default = 0 <br> 1 | `.` is the min of `?` <br> `. = floor(?)`
-| `⟦` | Range ascending | Default <br> 1 <br> 2 |  
+| `⟦` | Range ascending | Default = 0 <br> 1 <br> 2 | `. = [0, …, ?]` <br> `. = [1, …, ?]` <br> `. = [1st elem of ?, 2nd elem of ?]
 | `⟧` | Range descending | Default <br> 1 <br> 2 |  
 | `ℕ` | Natural integer | Default <br> 1 <br> 2 |  
 | `ℤ` | Integer | Default <br> 1 <br> 2 |  
