@@ -1,4 +1,10 @@
+Metapredicates are built-in predicates that are applied on predicates. They are represented by superscript letters and directly follow the predicate on which you want to apply them.
 
+Just like built-in predicates, metapredicates also have an additional parameter called the *superscript* that directly follows the metapredicate name. It can either be a series of superscript digits or one of `⁽` and `⁾` to indicate that the first/last element of the input must be used as superscript (like built-in predicates and subscripts).
+
+For example, the code `pᶠ⁴²` can be read as *"find the first 42 permutations of the input"*.
+
+##List of built-in metapredicates
 
 |Symbol|Name|Superscript|                      Description|
 |:----:|:--------------:|:------:|:----------------------------------------------------------------------------------------|
