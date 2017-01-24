@@ -13,11 +13,11 @@
 | `↑` |  | Default |  
 | `↓` |  | Default |  
 | `↰` | Call predicate | Default <br> `I` | Call the current predicate recursively <br> Call the `I`th predicate
-| `↺` | Circular permute<br>counterclockwise | Default = 1 <br> `I` | Circular permute ccw once<br> Circular permute ccw `I` times  
-| `↻` | Circular permute<br>clockwise | Default <br> 1 <br> 2 |  
-| `√` | Root | Default <br> 1 <br> 2 |  
-| `⌉` | Ceil | Default <br> 1 <br> 2 |  
-| `⌋` | Floor | Default <br> 1 <br> 2 |  
+| `↺` | Circular permute<br>counterclockwise | Default = 1 <br> `I` | Circular permute ccw once <br> Circular permute ccw `I` times  
+| `↻` | Circular permute<br>clockwise | Default = 1 <br> `I` | Circular permute cw once <br> Circular permute cw `I` times
+| `√` | Root | Default = 2 <br> `I` | Square root <br> `I`th root
+| `⌉` | Ceil | Default = 0 <br> 1 | `.` is the max of `?` <br> `. = ceil(?)`
+| `⌋` | Floor | Default = 0 <br> 1 | `.` is the min of `?` <br> `. = floor(?)`
 | `⟦` | Range ascending | Default <br> 1 <br> 2 |  
 | `⟧` | Range descending | Default <br> 1 <br> 2 |  
 | `ℕ` | Natural integer | Default <br> 1 <br> 2 |  
