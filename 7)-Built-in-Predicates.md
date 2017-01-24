@@ -41,7 +41,7 @@
 | `^` | Power | Default = 0 <br> `I` | `? = [A,B]`, `. = A^B` <br> `. = ?^I`
 | `a` |  | Default |  
 | `b` | Behead | Default = 1 <br> `I` | `. = ?` minus the head <br> `. = ?` minus the first `I` elements
-| `c` | Concatenate | Default = 0 <br> `I` | Concatenate `?` into `.` <br> Concatenate `?` into `.`, `?` has `I` elems
+| `c` | Concatenate | Default = 0 <br> `I` | Concatenate `?` into `.` <br> Concatenate `?` into `.`, `length(?) = I`
 | `d` | Duplicates | Default <br> 1 <br> 2 | 
 | `e` |  | Default | 
 | `f` |  | Default | 
