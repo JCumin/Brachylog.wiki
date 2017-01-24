@@ -96,11 +96,11 @@
 | `ṅ` | Negate | Default | `. = -I`
 | `ȯ` |  | Default | 
 | `ṗ` | Prime | Default | `. = ?` is a prime number
-| `ṙ` | Random number | Default <br> 1 <br> 2 | `.` is a random number in `[0, ?]` <br> `.` is a random number in [0, 1] <br> `? = [A,B]`, `.` is a random number in `[A,B]`
-| `ṡ` | To string | Default <br> 1 <br> 2 | 
+| `ṙ` | Random number | Default <br> 1 <br> 2 | `.` is a random number in `[0, ?]` <br> `.` is a random number in [0, 1] <br> `.` is a random number in `[A,B] = ?`
+| `ṡ` | To string | Default | `.` is the string representation of the number `?`
 | `ṫ` |  | Default | 
 | `ẇ` |  | Default | 
 | `ẋ` |  | Default | 
 | `ẏ` |  | Default | 
 | `ż` |  | Default |
-| `≜` | Label | Default <br> 1 <br> 2 | 
+| `≜` | Label | Default = 0 | Affects an integer to `. = ?` (or their elements) that matches their constraints
