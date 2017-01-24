@@ -10,11 +10,11 @@
 | `ᶠ` |  | Default <br> `I` | Find all outputs of the predicate for `?` <br> Find the first `I` outputs of the predicate for `?`
 | `ᵍ` |  | Default = 0 <br> 1 | 
 | `ʰ` |  | Default | 
-| `ⁱ` |  | Default = 0 <br> 1 | 
+| `ⁱ` |  | Default = 1 <br> `I` | Apply once the predicate to `?` <br> Apply `I` times the predicate to `?`
 | `ʲ` |  | Default | 
 | `ᵏ` |  | Default | 
 | `ˡ` |  | Default = 0 <br> 1 | 
-| `ᵐ` |  | Default = 0 <br> 1 | 
+| `ᵐ` |  | Default = 1 <br> `I` | Apply the predicate to each element of `?` <br> `I` levels of mapping
 | `ⁿ` |  | Default | 
 | `ᵒ` |  | Default | 
 | `ᵖ` |  | Default | 
