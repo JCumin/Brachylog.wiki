@@ -49,19 +49,19 @@
 | `h` | Head | Default = `1` | `.` is the first element of `?`
 | `i` |  | Default | 
 | `j` | Juxtapose | Default = 2 <br> `I` | `.` is `?` concatenated with `?` <br> `.` is `?` concatenated `I` times
-| `k` | Knife | Default <br> 1 <br> 2 | 
-| `l` | Length | Default <br> 1 <br> 2 | 
+| `k` | Knife | Default = 1 <br> `I` | `. = ?` minus the tail <br> `. = ?` minus the last `I` elements
+| `l` | Length | Default = 0 | `.` is the length of `?`
 | `m` |  | Default | 
 | `n` |  | Default | 
-| `o` | Order | Default <br> 1 <br> 2 | 
-| `p` | Permute | Default <br> 1 <br> 2 | 
+| `o` | Order | Default = 0 <br> 1 | `.` is `?` sorted in ascending order <br> `.` is `?` sorted in descending order
+| `p` | Permute | Default = 0 | `.` is a permutation of `?`
 | `q` |  | Default | 
 | `r` |  | Default | 
-| `s` | Substring | Default <br> 1 <br> 2 | 
-| `t` | Tail | Default <br> 1 <br> 2 | 
+| `s` | Substring | Default <br> `I` | `.` is a substring of `?` <br> `.` is a substring of `?` of length `I`
+| `t` | Tail | Default = 1 | `.` is the last element of `?`
 | `u` |  | Default | 
 | `v` |  | Default | 
-| `w` | Write | Default <br> 1 <br> 2 | 
+| `w` | Write | Default = 0 <br> 1 | Write `?` to `STDOUT`. `.` ignored <br> `? = [A,B]`, write `A` with format `B`. `.` ignored
 | `x` | Xterminate | Default <br> 1 <br> 2 | 
 | `y` |  | Default | 
 | `z` | Zip | Default <br> 1 <br> 2 | 
