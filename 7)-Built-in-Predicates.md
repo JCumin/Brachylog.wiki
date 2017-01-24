@@ -61,8 +61,8 @@
 | `t` | Tail | Default = 1 | `.` is the last element of `?`
 | `u` |  | Default | 
 | `v` |  | Default | 
-| `w` | Write | Default = 0 <br> 1 | Write `?` to `STDOUT`. `.` ignored <br> `? = [A,B]`, write `A` with format `B`. `.` ignored
-| `x` | Xterminate | Default <br> 1 <br> 2 | 
+| `w` | Write | Default = 0 <br> 1 | Write `?` to `STDOUT`. `.` ignored <br> `? = [A,B]`, write `A` with [format](http://www.swi-prolog.org/pldoc/man?predicate=format/2) `B`
+| `x` | Xterminate | Default = 0 | `? = [H|T]`, `.` is `H` with elements of `T` removed
 | `y` |  | Default | 
 | `z` | Zip | Default <br> 1 <br> 2 | 
 | `ạ` | To codes | Default <br> 1 <br> 2 | 
