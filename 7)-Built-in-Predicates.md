@@ -22,8 +22,8 @@
 | `⟧` | Range descending | Default = 0 <br> 1 <br> 2 | `. = [?, …, 0]` <br> `. = [?, …, 1]` <br> `. = [?⌉, ?⌋]``  
 | `ℕ` | Natural integer | Default = 0 <br> | `? = . ≥ 0` <br> `? = . ≥ I`
 | `ℤ` | Integer | Default <br> `I` | `? = .` is any integer <br> `? = . ≤ -I`
-| `ℝ` | Float | Default <br> `I` | `? = .` is a float <br> Convert `?` from in to float `.`
-| `∅` | Empty | Default <br> 1 <br> 2 |  
+| `ℝ` | Float | Default <br> `I` | `? = .` is a float <br> Convert `?` from int to float `.`
+| `∅` | Empty | Default | `? = [] ∨ "" ∨ 0 ∨ 0.0`. `.` ignored
 | `≠` | Different | Default <br> 1 <br> 2 |  
 | `≡` |  | Default <br> 1 <br> 2 |  
 | `÷` | Integer division | Default <br> 1 <br> 2 |  
