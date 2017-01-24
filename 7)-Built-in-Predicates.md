@@ -2,10 +2,10 @@
 
 |Symbol|Name|Subscript|                               Description|
 |:----:|:--------------:|:------:|:----------------------------------------------------------------------------------------|
-| `≤` | Less-equal | Default <br> 1 <br> 2 | 
-| `≥` | Greater-equal | Default <br> 1 <br> 2 |  
-| `∈` | Contains | Default <br> 1 <br> 2 |  
-| `∋` | In | Default <br> 1 <br> 2 |  
+| `≤` | Less-equal | Default = 0 <br> 1 | `? ≤ .` <br> `?` is a non-decreasing list
+| `≥` | Greater-equal | Default = 0 <br> 1 | `? ≥ .` <br> `?` is a non-increasing list
+| `∈` | Contains | Default <br> `I` | 
+| `∋` | In | Default <br> `I` | `.` is an element of `?` <br> `.` is the `I`th element of `?`
 | `⊆` | Superset | Default <br> 1 <br> 2 |  
 | `⊇` | Subset | Default <br> 1 <br> 2 |  
 | `↔` | Reverse | Default <br> 1 <br> 2 |  
