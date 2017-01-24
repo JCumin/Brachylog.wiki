@@ -1,4 +1,4 @@
-All built-in predicates act like user-defined predicates as described in the previous section: they have one Input variable and one Output variable. However, built-in predicates also have a *subscript*, which is an additional parameter which can change the behavior of the predicate.
+All built-in predicates act like user-defined predicates as described in the previous section: they have one Input variable `?` and one Output variable `.`. However, built-in predicates also have a *subscript*, which is an additional parameter which can change the behavior of the predicate.
 
 For example, the built-in predicate `+`, by default, applies the constraint that the sum of the elements of `?` must result in `.`. In that case, the input is necessarily a list. However, the built-in predicate `+₁`, with subscript `₁`, applies the constraint that `? + 1 = .` (i.e. incrementation).
 
