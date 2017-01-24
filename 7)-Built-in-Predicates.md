@@ -70,22 +70,22 @@
 | `ḍ` | Dichotomize | Default = 2 <br> `I` | `.` is `?` splitted in half <br> `.` is `?` splitted in `I` equal parts
 | `ẹ` | Elements | Default | `.` is the list of elements of `?`. Automatically vectorizes
 | `ḥ` |  | Default | 
-| `ị` | To number | Default | `.` is the integer represented by the string `?`
+| `ị` | To number | Default | `.` is the number represented by the string `?`
 | `ḳ` |  | Default | 
-| `ḷ` | Lowercase | Default <br> 1 <br> 2 | 
+| `ḷ` | Lowercase | Default | `.` is `?` lowercased
 | `ṃ` |  | Default | 
-| `ṇ` | Split lines | Default <br> 1 <br> 2 | 
+| `ṇ` | Split lines | Default | `.` is the list of lines in the string `?`
 | `ọ` |  | Default | 
-| `ṛ` | Random element | Default <br> 1 <br> 2 | 
-| `ṣ` | Shuffle | Default <br> 1 <br> 2 | 
+| `ṛ` | Random element | Default | `.` is a random element of `?`
+| `ṣ` | Shuffle | Default | `.` is a random permutation of `?`
 | `ṭ` |  | Default | 
-| `ụ` | Uppercase | Default <br> 1 <br> 2 | 
+| `ụ` | Uppercase | Default | `.` is `?` uppercased
 | `ṿ` |  | Default | 
-| `ẉ` | Writeln | Default <br> 1 <br> 2 | 
+| `ẉ` | Writeln | `I` | Like `w` followed by a linebreak
 | `ỵ` |  | Default | 
 | `ẓ` |  | Default | 
-| `ȧ` | Absolute value | Default <br> 1 <br> 2 | 
-| `ḃ` | Base | Default <br> 1 <br> 2 | 
+| `ȧ` | Absolute value | Default | `. = abs(?)`
+| `ḃ` | Base | Default = 2 <br> `I` | `.` is the list of digits of `?` in base 2
 | `ċ` | Coerce | Default <br> 1 <br> 2 | 
 | `ḋ` | Prime decomposition | Default <br> 1 <br> 2 | 
 | `ė` |  | Default | 
