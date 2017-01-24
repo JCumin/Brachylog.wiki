@@ -85,18 +85,18 @@
 | `ỵ` |  | Default | 
 | `ẓ` |  | Default | 
 | `ȧ` | Absolute value | Default | `. = abs(?)`
-| `ḃ` | Base | Default = 2 <br> `I` | `.` is the list of digits of `?` in base 2
-| `ċ` | Coerce | Default <br> 1 <br> 2 | 
-| `ḋ` | Prime decomposition | Default <br> 1 <br> 2 | 
+| `ḃ` | Base | Default = 2 <br> `I` | `.` is the list of digits of `?` in base 2 <br> `.` is the list of digits of `?` in base `I`
+| `ċ` | Coerce | Default <br> 1 <br> 2 | `.= ?` is a list <br> `. = ?` is an integer <br> `. = ?` is a string
+| `ḋ` | Prime decomposition | `.` is the list of prime factors of `?`
 | `ė` |  | Default | 
-| `ḟ` | Factorial | Default <br> 1 <br> 2 | 
+| `ḟ` | Factorial | Default | `.` is the factorial of `?` 
 | `ġ` |  | Default | 
 | `ḣ` |  | Default | 
 | `ṁ` |  | Default | 
-| `ṅ` | Negate | Default <br> 1 <br> 2 | 
+| `ṅ` | Negate | Default | `. = -I`
 | `ȯ` |  | Default | 
-| `ṗ` | Prime | Default <br> 1 <br> 2 | 
-| `ṙ` | Random number | Default <br> 1 <br> 2 | 
+| `ṗ` | Prime | Default | `. = ?` is a prime number
+| `ṙ` | Random number | Default <br> 1 <br> 2 | `.` is a random number in `[0, ?]` <br> `.` is a random number in [0, 1] <br> `? = [A,B]`, `.` is a random number in `[A,B]`
 | `ṡ` | To string | Default <br> 1 <br> 2 | 
 | `ṫ` |  | Default | 
 | `ẇ` |  | Default | 
