@@ -1,6 +1,6 @@
 
 
-|Symbol|Name|Subscript|                               Description|
+|Symbol|Name|Subscript|                      Description|
 |:----:|:--------------:|:------:|:----------------------------------------------------------------------------------------|
 | `≤` | Less-equal | Default = 0 <br> 1 | `? ≤ .` <br> `?` is a non-decreasing list
 | `≥` | Greater-equal | Default = 0 <br> 1 | `? ≥ .` <br> `?` is a non-increasing list
