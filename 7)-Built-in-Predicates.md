@@ -70,7 +70,7 @@
 | `ḍ` | Dichotomize | Default = 2 <br> `I` | `.` is `?` splitted in half <br> `.` is `?` splitted in `I` equal parts
 | `ẹ` | Elements | Default | `.` is the list of elements of `?`. Automatically vectorizes
 | `ḥ` |  | Default | 
-| `ị` | To number | Default <br> 1 <br> 2 | 
+| `ị` | To number | Default | `.` is the integer represented by the string `?`
 | `ḳ` |  | Default | 
 | `ḷ` | Lowercase | Default <br> 1 <br> 2 | 
 | `ṃ` |  | Default | 
