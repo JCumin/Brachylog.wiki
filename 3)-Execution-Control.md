@@ -8,7 +8,7 @@ For instance, `42` unifies both the Input and the Output with 42, whereas `∧42
 
 ##`∨` - Logical *or*
 
-As its name suggest, `∨` is used to denote logical or. Unlike `|` (to create a new rule, which is also a disjunction), the Input is not implicitely available after it. In fact, `∨` breaks implicit unification like `∧`.
+As its name suggests, `∨` is used to denote logical or. Unlike `|` (to create a new rule, which is also a disjunction), the Input is not implicitely available after it. In fact, `∨` breaks implicit unification like `∧`.
 
 *Note: this character looks like `v` (the letter), but are in fact not the same.*
 
