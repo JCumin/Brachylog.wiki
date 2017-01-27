@@ -8,7 +8,7 @@ For example, the code `pᶠ⁴²` can be read as *"find the first 42 permutation
 
 |Symbol|Name|Superscript|                      Description|
 |:----:|:--------------:|:------:|:----------------------------------------------------------------------------------------|
-| `ᵃ` |  | Default | 
+| `ᵃ` | Accumulate | Default | *Not implemented*
 | `ᵇ` |  | Default | 
 | `ᶜ` |  | Default | 
 | `ᵈ` |  | Default | 
