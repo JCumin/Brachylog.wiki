@@ -82,7 +82,7 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `ḳ` |  | Default | 
 | `ḷ` | Lowercase | Default | `.` is `?` lowercased
 | `ṃ` |  | Default | 
-| `ṇ` | Split lines | Default <br> 1 <br> 2 | `.` is the list of lines in the string `?` <br> `.` is the list of space-separated words in `?` <br> `.` is the list of space-and-line-separated words in `?`
+| `ṇ` | Split lines | Default <br> 1 <br> 2 | `.` is the list of lines in the string `?` <br> `.` is `?` split on spaces <br> `.` is `?` split on spaces and lines
 | `ọ` |  | Default | 
 | `ṛ` | Random element | Default | `.` is a random element of `?`
 | `ṣ` | Shuffle | Default | `.` is a random permutation of `?`
