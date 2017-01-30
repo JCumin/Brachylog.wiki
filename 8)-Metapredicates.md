@@ -25,7 +25,7 @@ For example, the code `pᶠ⁴²` can be read as *"find the first 42 permutation
 | `ᵒ` | Order by | Default | *Not implemented*
 | `ᵖ` |  | Default | 
 | `ʳ` | Right fold | Default | *Not implemented*
-| `ˢ` | Select | Default | *Not implemented*
+| `ˢ` | Select | Default | Find outputs of the predicate for each element of `?`
 | `ᵗ` |  | Default | 
 | `ᵘ` |  | Default | 
 | `ᵛ` |  | Default | 
