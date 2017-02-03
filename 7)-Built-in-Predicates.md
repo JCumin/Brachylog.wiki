@@ -11,71 +11,71 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 |Symbol|Name|Subscript|                      Description|
 |:----:|:--------------:|:------:|:----------------------------------------------------------------------------------------|
 | `≤` | Less-equal | Default=0 <br> 1 | `? ≤ .` <br> `?` is a non-decreasing list
-| `≥` | Greater-equal | Default = 0 <br> 1 | `? ≥ .` <br> `?` is a non-increasing list
+| `≥` | Greater-equal | Default=0 <br> 1 | `? ≥ .` <br> `?` is a non-increasing list
 | `∈` | Contains | Default <br> `I` | `.` contains `?` <br> `.` contains `?` at index `I`
 | `∋` | In | Default <br> `I` | `.` is an element of `?` <br> `.` is the `I`th element of `?`
-| `⊆` | Superset | Default = 0 | `?` is an ordered subset of `.`
-| `⊇` | Subset | Default = 0 | `.` is an ordered subset of `?`
-| `↔` | Reverse | Default = 0 | `.` is the reverse of `?`
+| `⊆` | Superset | Default=0 | `?` is an ordered subset of `.`
+| `⊇` | Subset | Default=0 | `.` is an ordered subset of `?`
+| `↔` | Reverse | Default=0 | `.` is the reverse of `?`
 | `↕` |  | Default |  
 | `↑` |  | Default |  
 | `↓` |  | Default |  
 | `↰` | Call predicate | Default <br> `I` | Call the current predicate recursively <br> Call the `I`th predicate
-| `↺` | Circular <br> permute<br>counterclockwise | Default = 1 <br> `I` | Circular permute ccw once <br> Circular permute ccw `I` times  
-| `↻` | Circular <br> permute<br>clockwise | Default = 1 <br> `I` | Circular permute cw once <br> Circular permute cw `I` times
-| `√` | Root | Default = 2 <br> `I` | Square root <br> `I`th root
-| `⌉` | Ceil | Default = 0 <br> 1 | `.` is the max of `?` <br> `. = ceil(?)`
-| `⌋` | Floor | Default = 0 <br> 1 | `.` is the min of `?` <br> `. = floor(?)`
-| `⟦` | Range ascending | Default = 0 <br> 1 <br> 2 | `. = [0, …, ?]` <br> `. = [1, …, ?]` <br> `. = [?⌋, ?⌉]`
-| `⟧` | Range descending | Default = 0 <br> 1 <br> 2 | `. = [?, …, 0]` <br> `. = [?, …, 1]` <br> `. = [?⌉, ?⌋]``  
-| `ℕ` | Natural integer | Default = 0 <br> | `? = . ≥ 0` <br> `? = . ≥ I`
+| `↺` | Circular <br> permute<br>counterclockwise | Default=1 <br> `I` | Circular permute ccw once <br> Circular permute ccw `I` times  
+| `↻` | Circular <br> permute<br>clockwise | Default=1 <br> `I` | Circular permute cw once <br> Circular permute cw `I` times
+| `√` | Root | Default=2 <br> `I` | Square root <br> `I`th root
+| `⌉` | Ceil | Default=0 <br> 1 | `.` is the max of `?` <br> `. = ceil(?)`
+| `⌋` | Floor | Default=0 <br> 1 | `.` is the min of `?` <br> `. = floor(?)`
+| `⟦` | Range ascending | Default=0 <br> 1 <br> 2 | `. = [0, …, ?]` <br> `. = [1, …, ?]` <br> `. = [?⌋, ?⌉]`
+| `⟧` | Range descending | Default=0 <br> 1 <br> 2 | `. = [?, …, 0]` <br> `. = [?, …, 1]` <br> `. = [?⌉, ?⌋]``  
+| `ℕ` | Natural integer | Default=0 <br> | `? = . ≥ 0` <br> `? = . ≥ I`
 | `ℤ` | Integer | Default <br> `I` | `? = .` is any integer <br> `? = . ≤ -I`
 | `ℝ` | Float | Default <br> `I` | `? = .` is a float <br> Convert `?` from int to float `.`
 | `∅` | Empty | Default | `? = [] ∨ "" ∨ 0 ∨ 0.0`. `.` ignored
 | `≠` | Different | Default | All elements of `? = .` are different
 | `≡` |  | Default | 
-| `÷` | Integer division | Default = 0 <br> `I` | `? = [A,B]`, `. = floor(A/B)` <br> `. = floor(?/I)` 
-| `×` | Multiply | Default = 0 <br> `I` | `.` is the product of element of `?` <br> `. = ? × I`
-| `%` | Modulo | Default = 0 <br> `I` | `? = [A,B]`, `. = A mod B` <br> `. = ? mod I`
+| `÷` | Integer division | Default=0 <br> `I` | `? = [A,B]`, `. = floor(A/B)` <br> `. = floor(?/I)` 
+| `×` | Multiply | Default=0 <br> `I` | `.` is the product of element of `?` <br> `. = ? × I`
+| `%` | Modulo | Default=0 <br> `I` | `? = [A,B]`, `. = A mod B` <br> `. = ? mod I`
 | `&` |  | Default | 
-| `*` | Exp | Default = 0 <br> 1 <br> 2 <br> 3 <br> 4 <br> 5 <br> 6 <br> 7 <br> 8 <br> 9 <br> 10 <br> 11 <br> 12 <br> 13| `. = exp(?)` <br> `. = ln(?)` <br> `. = cos(?)` <br> `. = sin(?)` <br> `. = tan(?)` <br> `. = arccos(?)` <br> `. = arcsin(?)` <br> `. = arctan(?)` <br> `. = cosh(?)` <br> `. = sinh(?)` <br> `. = tanh(?)` <br> `. = arcosh(?)` <br> `. = arsinh(?)` <br> `. = artanh(?)`
-| `+` | Plus | Default = 0 <br> `I` | `.` is the sum of elements of `?` <br> `. = ? + I`
-| `-` | Minus | Default = 0 <br> `I` | `.` is the difference of elements of `?` <br> `. = ? - I`
-| `/` | Divide | Default = 0 <br> `I` | `? = [A,B]`, `. = A/B` <br> `. = ?/I`
-| `<` | Less | Default = 0 <br> 1 | `? < .` <br> `?` is an increasing list
-| `=` | Equal |Default = 0 | All elements of `?` are equal
-| `>` | Greater | Default = 0 <br> 1 | `? > .` <br> `?` is a decreasing list
-| `\` | Transpose | Default = 0 | `. = ?ᵀ`
-| `^` | Power | Default = 0 <br> `I` | `? = [A,B]`, `. = A^B` <br> `. = ?^I`
+| `*` | Exp | Default=0 <br> 1 <br> 2 <br> 3 <br> 4 <br> 5 <br> 6 <br> 7 <br> 8 <br> 9 <br> 10 <br> 11 <br> 12 <br> 13| `. = exp(?)` <br> `. = ln(?)` <br> `. = cos(?)` <br> `. = sin(?)` <br> `. = tan(?)` <br> `. = arccos(?)` <br> `. = arcsin(?)` <br> `. = arctan(?)` <br> `. = cosh(?)` <br> `. = sinh(?)` <br> `. = tanh(?)` <br> `. = arcosh(?)` <br> `. = arsinh(?)` <br> `. = artanh(?)`
+| `+` | Plus | Default=0 <br> `I` | `.` is the sum of elements of `?` <br> `. = ? + I`
+| `-` | Minus | Default=0 <br> `I` | `.` is the difference of elements of `?` <br> `. = ? - I`
+| `/` | Divide | Default=0 <br> `I` | `? = [A,B]`, `. = A/B` <br> `. = ?/I`
+| `<` | Less | Default=0 <br> 1 | `? < .` <br> `?` is an increasing list
+| `=` | Equal |Default=0 | All elements of `?` are equal
+| `>` | Greater | Default=0 <br> 1 | `? > .` <br> `?` is a decreasing list
+| `\` | Transpose | Default=0 | `. = ?ᵀ`
+| `^` | Power | Default=0 <br> `I` | `? = [A,B]`, `. = A^B` <br> `. = ?^I`
 | `a` |  | Default |  
-| `b` | Behead | Default = 1 <br> `I` | `. = ?` minus the head <br> `. = ?` minus the first `I` elements
-| `c` | Concatenate | Default = 0 <br> `I` | Concatenate `?` into `.` <br> Concatenate `?` into `.`, `length(?) = I`
-| `d` | Duplicates | Default = 0 | `.` is `?` without duplicates
+| `b` | Behead | Default=1 <br> `I` | `. = ?` minus the head <br> `. = ?` minus the first `I` elements
+| `c` | Concatenate | Default=0 <br> `I` | Concatenate `?` into `.` <br> Concatenate `?` into `.`, `length(?) = I`
+| `d` | Duplicates | Default=0 | `.` is `?` without duplicates
 | `e` |  | Default | 
 | `f` |  | Default | 
-| `g` | Group | Default = `1` <br> `I` | `. = [?]` <br> `. = […[?]…]` (nested `I` times)
-| `h` | Head | Default = `1` | `.` is the first element of `?`
+| `g` | Group | Default=1 <br> `I` | `. = [?]` <br> `. = […[?]…]` (nested `I` times)
+| `h` | Head | Default=1 | `.` is the first element of `?`
 | `i` |  | Default | 
-| `j` | Juxtapose | Default = 2 <br> `I` | `.` is `?` concatenated with `?` <br> `.` is `?` concatenated `I` times
-| `k` | Knife | Default = 1 <br> `I` | `. = ?` minus the tail <br> `. = ?` minus the last `I` elements
-| `l` | Length | Default = 0 | `.` is the length of `?`
+| `j` | Juxtapose | Default=2 <br> `I` | `.` is `?` concatenated with `?` <br> `.` is `?` concatenated `I` times
+| `k` | Knife | Default=1 <br> `I` | `. = ?` minus the tail <br> `. = ?` minus the last `I` elements
+| `l` | Length | Default=0 | `.` is the length of `?`
 | `m` |  | Default | 
 | `n` |  | Default | 
-| `o` | Order | Default = 0 <br> 1 | `.` is `?` sorted in ascending order <br> `.` is `?` sorted in descending order
-| `p` | Permute | Default = 0 | `.` is a permutation of `?`
+| `o` | Order | Default=0 <br> 1 | `.` is `?` sorted in ascending order <br> `.` is `?` sorted in descending order
+| `p` | Permute | Default=0 | `.` is a permutation of `?`
 | `q` |  | Default | 
 | `r` |  | Default | 
 | `s` | Substring | Default <br> `I` | `.` is a substring of `?` <br> `.` is a substring of `?` of length `I`
-| `t` | Tail | Default = 1 | `.` is the last element of `?`
+| `t` | Tail | Default=1 | `.` is the last element of `?`
 | `u` |  | Default | 
 | `v` |  | Default | 
-| `w` | Write | Default = 0 <br> 1 | Write `?` to `STDOUT`. `.` ignored <br> `? = [A,B]`, write `A` with [format](http://www.swi-prolog.org/pldoc/man?predicate=format/2) `B`
-| `x` | Xterminate | Default = 0 | `? = [H|T]`, `.` is `H` with elements of `T` removed
+| `w` | Write | Default=0 <br> 1 | Write `?` to `STDOUT`. `.` ignored <br> `? = [A,B]`, write `A` with [format](http://www.swi-prolog.org/pldoc/man?predicate=format/2) `B`
+| `x` | Xterminate | Default=0 | `? = [H|T]`, `.` is `H` with elements of `T` removed
 | `y` |  | Default | 
-| `z` | Zip | Default = 0 | `.` is elements of `?` zipped together
+| `z` | Zip | Default=0 | `.` is elements of `?` zipped together
 | `ạ` | To codes | Default | `.` is the list of char codes of string `?`
 | `ḅ` | Blocks | Default | `.` concatenated is `?`. All elements  of elements of `.` are equal 
-| `ḍ` | Dichotomize | Default = 2 <br> `I` | `.` is `?` splitted in half <br> `.` is `?` splitted in `I` equal parts
+| `ḍ` | Dichotomize | Default=2 <br> `I` | `.` is `?` splitted in half <br> `.` is `?` splitted in `I` equal parts
 | `ẹ` | Elements | Default | `.` is the list of elements of `?`. Automatically vectorizes
 | `ḥ` |  | Default | 
 | `ị` | To number | Default | `.` is the number represented by the string `?`
@@ -93,7 +93,7 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `ỵ` |  | Default | 
 | `ẓ` |  | Default | 
 | `ȧ` | Absolute value | Default | `. = abs(?)`
-| `ḃ` | Base | Default = 2 <br> `I` | `.` is the list of digits of `?` in base 2 <br> `.` is the list of digits of `?` in base `I`
+| `ḃ` | Base | Default=2 <br> `I` | `.` is the list of digits of `?` in base 2 <br> `.` is the list of digits of `?` in base `I`
 | `ċ` | Coerce | Default <br> 1 <br> 2 | `.= ?` is a list <br> `. = ?` is an integer <br> `. = ?` is a string
 | `ḋ` | Prime decomposition | Default | `.` is the list of prime factors of `?`
 | `ė` |  | Default | 
@@ -111,4 +111,4 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `ẋ` |  | Default | 
 | `ẏ` |  | Default | 
 | `ż` |  | Default |
-| `≜` | Label | Default = 0 | Affects an integer to `. = ?` (or their elements) that matches their constraints
+| `≜` | Label | Default=0 | Affects an integer to `. = ?` (or their elements) that matches their constraints
