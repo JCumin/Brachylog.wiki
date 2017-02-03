@@ -10,7 +10,7 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 
 |Symbol|Name|Subscript|                      Description|
 |:----:|:--------------:|:------:|:----------------------------------------------------------------------------------------|
-| `≤` | Less-equal | Default = 0 <br> 1 | `? ≤ .` <br> `?` is a non-decreasing list
+| `≤` | Less-equal | Default=0 <br> 1 | `? ≤ .` <br> `?` is a non-decreasing list
 | `≥` | Greater-equal | Default = 0 <br> 1 | `? ≥ .` <br> `?` is a non-increasing list
 | `∈` | Contains | Default <br> `I` | `.` contains `?` <br> `.` contains `?` at index `I`
 | `∋` | In | Default <br> `I` | `.` is an element of `?` <br> `.` is the `I`th element of `?`
