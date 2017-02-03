@@ -95,7 +95,7 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `ȧ` | Absolute value | Default | `. = abs(?)`
 | `ḃ` | Base | Default = 2 <br> `I` | `.` is the list of digits of `?` in base 2 <br> `.` is the list of digits of `?` in base `I`
 | `ċ` | Coerce | Default <br> 1 <br> 2 | `.= ?` is a list <br> `. = ?` is an integer <br> `. = ?` is a string
-| `ḋ` | Prime decomposition | `.` is the list of prime factors of `?`
+| `ḋ` | Prime decomposition | Default | `.` is the list of prime factors of `?`
 | `ė` |  | Default | 
 | `ḟ` | Factorial | Default | `.` is the factorial of `?` 
 | `ġ` |  | Default | 
