@@ -47,7 +47,7 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `>` | Greater | Default=0 <br> 1 | `? > .` <br> `?` is a decreasing list
 | `\` | Transpose | Default=0 | `. = ?ᵀ`
 | `^` | Power | Default=0 <br> `I` | `? = [A,B]`, `. = A^B` <br> `. = ?^I`
-| `a` |  | Default |  
+| `a` | Adfix | Default  <br> 0 <br> 1| `.` is an adfix of `?` <br> `.` is a prefix of `?` <br> `.` is a suffix of `?` 
 | `b` | Behead | Default=1 <br> `I` | `. = ?` minus the head <br> `. = ?` minus the first `I` elements
 | `c` | Concatenate | Default=0 <br> `I` | Concatenate `?` into `.` <br> Concatenate `?` into `.`, `length(?) = I`
 | `d` | Duplicates | Default=0 | `.` is `?` without duplicates
