@@ -52,7 +52,7 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `c` | Concatenate | Default=0 <br> `I` | Concatenate `?` into `.` <br> Concatenate `?` into `.`, `length(?) = I`
 | `d` | Duplicates | Default=0 | `.` is `?` without duplicates
 | `e` |  | Default | 
-| `f` | Factors | Default | `.` is the list of factors of `N` (with the same sign)
+| `f` | Factors | Default | `.` is the list of factors of `?`
 | `g` | Group | Default=1 <br> `I` | `. = [?]` <br> `. = […[?]…]` (nested `I` times)
 | `h` | Head | Default=1 | `.` is the first element of `?`
 | `i` |  | Default | 
