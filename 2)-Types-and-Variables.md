@@ -6,6 +6,8 @@ Any string of uppercase latin letters is a variable identifier, initially not un
 
 `?` and `.` are special variables which are the Input and the Output of the current rule they are in.
 
+The input `?` can take *subscripts* (like built-in predicates). `?₍` is the first element of the Input. `?₎` is the last element of the Input. `?₄₂` for example is the 42th element of the Input.
+
 Variables can be unified by using them as inputs or outputs to predicates or by direcly unifying them with other variables. For example, `I J` will unify `I` with `J` (or fail if they cannot be unified).
 
 ##Lists
