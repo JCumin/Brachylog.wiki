@@ -14,7 +14,7 @@ For example, the code `pᶠ⁴²` can be read as *"find the first 42 permutation
 | `ᵈ` |  | Default | 
 | `ᵉ` |  | Default | 
 | `ᶠ` | Find | Default <br> `I` | Find all outputs of the predicate for `?` <br> Find the first `I` outputs of the predicate for `?`
-| `ᵍ` | Group by | Default | *Not implemented*
+| `ᵍ` | Group by | Default | Groups elements of `?` together into `.` if they generate the same output to the predicate.
 | `ʰ` |  | Default | 
 | `ⁱ` | Iterate | Default = 1 <br> `I` | Apply once the predicate to `?` <br> Apply `I` times the predicate to `?`
 | `ʲ` |  | Default | 
