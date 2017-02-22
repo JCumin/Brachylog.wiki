@@ -19,7 +19,7 @@ For example, the code `pᶠ⁴²` can be read as *"find the first 42 permutation
 | `ⁱ` | Iterate | Default = 1 <br> `I` | Apply once the predicate to `?` <br> Apply `I` times the predicate to `?`
 | `ʲ` |  | Default | 
 | `ᵏ` |  | Default | 
-| `ˡ` | Left fold | Default | *Not implemented*
+| `ˡ` | Left fold | Default | Left fold of the predicate on `?`
 | `ᵐ` | Map | Default = 1 <br> `I` | Map the predicate to each element of `?` <br> Nested map `I` times on `?`
 | `ⁿ` |  | Default | 
 | `ᵒ` | Order by | Default = 0 <br> 1 <br> 2 <br> 3 | `.` is `?` ordered  asc. by mapping the predicate <br> `.` is `?` ordered desc. by mapping the predicate <br> Same as 0 but `.` contains the elements of the map <br> Same as 1 but `.` contains the elements of the map
