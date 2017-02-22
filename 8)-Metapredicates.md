@@ -10,7 +10,7 @@ For example, the code `pᶠ⁴²` can be read as *"find the first 42 permutation
 |:----:|:--------------:|:------:|:----------------------------------------------------------------------------------------|
 | `ᵃ` | Accumulate | Default | *Not implemented*
 | `ᵇ` |  | Default | 
-| `ᶜ` |  | Default | 
+| `ᶜ` | Count | Default = 0 <br> 1 | Count all outputs of the predicate for `?` <br> Count all unique outputs of the predicate for `?`
 | `ᵈ` |  | Default | 
 | `ᵉ` |  | Default | 
 | `ᶠ` | Find | Default <br> `I` | Find all outputs of the predicate for `?` <br> Find the first `I` outputs of the predicate for `?`
