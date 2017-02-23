@@ -41,7 +41,7 @@ Letters with a dot above are preconstrained variables.
 | `Ȯ` |  | 
 | `Ṗ` |  | 
 | `Ṙ` |  | 
-| `Ṡ` |  | 
+| `Ṡ` | String | `Ṡ` is a string
 | `Ṫ` | Triplet | `[I,J,K]`
 | `Ẇ` |  | 
 | `Ẋ` |  | 
