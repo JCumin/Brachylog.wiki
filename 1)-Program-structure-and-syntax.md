@@ -1,6 +1,6 @@
-#Program Structure
+# Program Structure
 
-##Predicates and rules
+## Predicates and rules
 
 A Brachylog program is constituted of *predicates*, each predicate being constituted of *rules*. Each predicate corresponds to one line of code:
 
@@ -21,7 +21,7 @@ Brachylog is built on Prolog, and as such rules in Brachylog behave as you would
 
 Each predicate has two arguments: the *Input* and the *Output*. The Input is represented by `?` in the code, and the Output by `.`. At the beginning of each rule, the Input is implicitely the current variable. At the end of each rule, the Output is implicitely here too.
 
-##Syntax and our first Brachylog program
+## Syntax and our first Brachylog program
 
 Brachylog, like Prolog, uses *unification* and *backtracking* as basic mechanisms. Once a Brachylog variable is unified with something, it cannot be changed, unless backtracking occurs.
 
