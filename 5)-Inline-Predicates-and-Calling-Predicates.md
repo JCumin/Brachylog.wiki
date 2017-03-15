@@ -1,6 +1,6 @@
-#Inline Predicates and Calling Predicates
+# Inline Predicates and Calling Predicates
 
-##Inline Predicates
+## Inline Predicates
 
 One can define and call a predicate directly inside another predicate using curvy brackets `{...}`. For example:
 
@@ -14,7 +14,7 @@ Multiple rules can be written inside an inline predicate just like normal predic
 
 An inline predicate will be queried with the variable to the left of the opening `{` as Input and the variable to the right of the closing `}` as Output.
 
-##Calling Predicates
+## Calling Predicates
 
 The main predicate is the one you query to run your program. To call other predicates, you must use the built-in predicate `↰ - Call predicate`. The subscript of `↰` is the number of the predicate you want to call (default: recursive call).
 
