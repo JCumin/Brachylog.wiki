@@ -1,4 +1,4 @@
-#An Example: Primality Testing
+# An Example: Primality Testing
 
 Now that we have seen the basics of Brachylog, let's analyze a simple Brachylog program which solves a famous problem: testing whether or not a number is prime.
 
