@@ -6,7 +6,7 @@ It is possible to indicate that a value of `?` must be used as a subscript for t
 
 A lack of subscript means that the predicate uses its default behavior (which may be the same as the behavior for a specific subscript, see the list below).
 
-##List of built-in predicates
+## List of built-in predicates
 
 |Symbol|Name|Subscript|                      Description|
 |:----:|:--------------:|:------:|:----------------------------------------------------------------------------------------|
