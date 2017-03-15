@@ -1,4 +1,4 @@
-#Integers and Constraints
+# Integers and Constraints
 
 By default, and unlike Prolog, all integer operations use the [Constraint Logic Programming on Finite Domains (CLPFD) library of SWI-Prolog](https://github.com/triska/clpfd).
 
@@ -14,7 +14,7 @@ Floating point operations do not use CLPFD.
 
 You can force labelization of a variable or a list of variables using the built-in `≜` - Label.
 
-##Infinite Domains
+## Infinite Domains
 
 Unlike the standard CLP(FD) library of SWI-Prolog, Brachylog's labeling predicate `≜` works on infinite sets.
 
