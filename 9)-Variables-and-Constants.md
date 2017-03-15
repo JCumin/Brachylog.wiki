@@ -4,7 +4,7 @@ Letters with a dot below are string constants.
 
 Letters with a dot above are preconstrained variables.
 
-##List of built-in variables and constants
+## List of built-in variables and constants
 
 |Symbol|Name|                      Value|
 |:----:|:--------------:|:----------------------------------------------------------------------------------------|
