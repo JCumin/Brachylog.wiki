@@ -1,10 +1,12 @@
 #Execution Control
 
-##`∧` - Logical *and*
+##`∧ &` - Logical *and*
 
 Logical and is implicit in Brachylog. The comma is thus used mostly to *break implicit unification*.
 
 For instance, `42` unifies both the Input and the Output with 42, whereas `∧42` will only unify the Output with 42.
+
+`&` is the same as `∧?`, that is break unification with the previous variable and choose the Input as the current variables.
 
 ##`∨` - Logical *or*
 
