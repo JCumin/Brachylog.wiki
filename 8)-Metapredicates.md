@@ -4,7 +4,7 @@ Just like built-in predicates, metapredicates also have an additional parameter 
 
 For example, the code `pᶠ⁴²` can be read as *"find the first 42 permutations of the input"*.
 
-##List of built-in metapredicates
+## List of built-in metapredicates
 
 |Symbol|Name|Superscript|                      Description|
 |:----:|:--------------:|:------:|:----------------------------------------------------------------------------------------|
