@@ -111,4 +111,4 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `ẋ` |  | Default | 
 | `ẏ` |  | Default | 
 | `ż` |  | Default |
-| `≜` | Label | Default=0 | Affects an integer to `. = ?` (or their elements) that matches their constraints
+| `≜` | Label | Default=0 <br> 1 | Affects an integer to `. = ?` (or their elements) that matches their constraints <br> Same as Default but in a random order.
