@@ -2,7 +2,7 @@
 
 ## `∧ &` - Logical *and*
 
-Logical and is implicit in Brachylog. The comma is thus used mostly to *break implicit unification*.
+Logical and is implicit in Brachylog. `∧` is thus used mostly to *break implicit unification*.
 
 For instance, `42` unifies both the Input and the Output with 42, whereas `∧42` will only unify the Output with 42.
 
