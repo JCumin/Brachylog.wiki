@@ -37,7 +37,6 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `÷` | Integer division | Default=0 <br> `I` | `? = [A,B]`, `. = floor(A/B)` <br> `. = floor(?/I)` 
 | `×` | Multiply | Default=0 <br> `I` | `.` is the product of element of `?` <br> `. = ? × I`
 | `%` | Modulo | Default=0 <br> `I` | `? = [A,B]`, `. = A mod B` <br> `. = ? mod I`
-| `&` |  | Default | 
 | `*` | Exp | Default=0 <br> 1 <br> 2 <br> 3 <br> 4 <br> 5 <br> 6 <br> 7 <br> 8 <br> 9 <br> 10 <br> 11 <br> 12 <br> 13| `. = exp(?)` <br> `. = ln(?)` <br> `. = cos(?)` <br> `. = sin(?)` <br> `. = tan(?)` <br> `. = arccos(?)` <br> `. = arcsin(?)` <br> `. = arctan(?)` <br> `. = cosh(?)` <br> `. = sinh(?)` <br> `. = tanh(?)` <br> `. = arcosh(?)` <br> `. = arsinh(?)` <br> `. = artanh(?)`
 | `+` | Plus | Default=0 <br> `I` | `.` is the sum of elements of `?` <br> `. = ? + I`
 | `-` | Minus | Default=0 <br> `I` | `.` is the difference of elements of `?` <br> `. = ? - I`
