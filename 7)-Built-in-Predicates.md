@@ -28,7 +28,7 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `⌋` | Floor | Default=0 <br> 1 | `.` is the min of `?` <br> `. = floor(?)`
 | `⟦` | Range ascending | Default=0 <br> 1 <br> 2 | `. = [0, …, ?]` <br> `. = [1, …, ?]` <br> `. = [?⌋, ?⌉]`
 | `⟧` | Range descending | Default=0 <br> 1 <br> 2 | `. = [?, …, 0]` <br> `. = [?, …, 1]` <br> `. = [?⌉, ?⌋]``  
-| `ℕ` | Natural integer | Default=0 <br> | `? = . ≥ 0` <br> `? = . ≥ I`
+| `ℕ` | Natural integer | Default=0 <br> `I` | `? = . ≥ 0` <br> `? = . ≥ I`
 | `ℤ` | Integer | Default <br> `I` | `? = .` is any integer <br> `? = . ≤ -I`
 | `ℝ` | Float | Default <br> `I` | `? = .` is a float <br> Convert `?` from int to float `.`
 | `∅` | Empty | Default | `? = [] ∨ "" ∨ 0 ∨ 0.0`. `.` ignored
