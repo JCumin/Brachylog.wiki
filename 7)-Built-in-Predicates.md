@@ -21,8 +21,8 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `↑` |  | Default |  
 | `↓` |  | Default |  
 | `↰` | Call predicate | Default <br> `I` | Call the current predicate recursively <br> Call the `I`th predicate
-| `↺` | Cyclically <br> permute<br>counterclockwise | Default=1 <br> `I` | Cyclically permute ccw once <br> Circular permute ccw `I` times  
-| `↻` | Cyclically <br> permute<br>clockwise | Default=1 <br> `I` | Cyclically permute cw once <br> Circular permute cw `I` times
+| `↺` | Cyclically <br> permute<br>counterclockwise | Default=1 <br> `I` | Cyclically permute ccw once <br> Cyclically permute ccw `I` times  
+| `↻` | Cyclically <br> permute<br>clockwise | Default=1 <br> `I` | Cyclically permute cw once <br> Cyclically permute cw `I` times
 | `√` | Root | Default=2 <br> `I` | Square root <br> `I`th root
 | `⌉` | Ceil | Default=0 <br> 1 | `.` is the max of `?` <br> `. = ceil(?)`
 | `⌋` | Floor | Default=0 <br> 1 | `.` is the min of `?` <br> `. = floor(?)`
