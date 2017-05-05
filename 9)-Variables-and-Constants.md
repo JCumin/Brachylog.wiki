@@ -15,9 +15,9 @@ Letters with a dot above are preconstrained variables.
 | `Ḥ` | Hello, World! | `"Hello, World!"`
 | `Ị` | Integers | `"0123456789"`
 | `Ḳ` |  | 
-| `Ḷ` |  | 
+| `Ḷ` | Linebreak | `"\n"`
 | `Ṃ` |  | 
-| `Ṇ` | New line | `"\n"`
+| `Ṇ` | Alphanumeric | "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
 | `Ọ` |  | 
 | `Ṛ` |  | 
 | `Ṣ` | Space | `" "`
