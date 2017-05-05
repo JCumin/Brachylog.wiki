@@ -4,7 +4,7 @@ Now that we have seen the basics of Brachylog, let's analyze a simple Brachylog 
 
 Here is a Brachylog program which tests the primality of its Input:
 
-    2∨1<I<?¬(:I≜%0)
+    2∨1<I<?¬(;I≜%0)
 
 Let's decompose this piece of code:
 
@@ -12,7 +12,7 @@ Let's decompose this piece of code:
     ∨           OR
     1<I<?       Let I be an integer strictly between 1 and the Input.
     ¬(          Check that what is inside the parentheses cannot be true
-       :I≜%0    True if the remainder of the Input divided by a specific value of I is 0
+       ;I≜%0    True if the remainder of the Input divided by a specific value of I is 0
      )
 
 For the record, the following (much shorter) program will also test the primality of its Input:
