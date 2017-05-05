@@ -21,7 +21,7 @@ Letters with a dot above are preconstrained variables.
 | `Ọ` |  | 
 | `Ṛ` |  | 
 | `Ṣ` | Space | `" "`
-| `Ṭ` | Printable ASCII | ``" !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~"``
+| `Ṭ` | Printable ASCII | ``" !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{\|}~"``
 | `Ụ` |  | 
 | `Ṿ` | Vowels | `"aeiou"`
 | `Ẉ` | Vowels var | `"aeiouy"`
