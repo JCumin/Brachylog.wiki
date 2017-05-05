@@ -17,7 +17,7 @@ Letters with a dot above are preconstrained variables.
 | `Ḳ` |  | 
 | `Ḷ` | Linebreak | `"\n"`
 | `Ṃ` |  | 
-| `Ṇ` | Alphanumeric | "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
+| `Ṇ` | Alphanumeric | `"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"`
 | `Ọ` |  | 
 | `Ṛ` |  | 
 | `Ṣ` | Space | `" "`
