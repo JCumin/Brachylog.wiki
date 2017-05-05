@@ -14,6 +14,14 @@ As its name suggests, `∨` is used to denote logical or. Unlike `|` (to create 
 
 *Note: this character looks like `v` (the letter), but are in fact not the same.*
 
+## `,` - Append
+
+`,` is used to append inline a variable to the current variable. For example, `123,456` will result in `123456`, `[1,2],3` will result in `[1,2,3]`, `"test",3` will result in `["test",3]`.
+
+## `;` - Pair
+
+`;` will pair inline a variable to the current variable. For example, `123;456` will result in `[123,456]`, `[1,2];3` will result in `[[1,2],3]`, `"test";3` will result in `["test",3]`.
+
 ## `( )` - Parentheses
 
 Parentheses are used to group logical assertions together. The variable preceeding the opening parenthesis is implicitly available after it.
