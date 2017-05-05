@@ -16,7 +16,7 @@ As its name suggests, `∨` is used to denote logical or. Unlike `|` (to create 
 
 ## `,` - Append
 
-`,` is used to append inline a variable to the current variable. For example, `123,456` will result in `123456`, `[1,2],3` will result in `[1,2,3]`, `"test",3` will result in `["test",3]`.
+`,` will append inline a variable to the current variable. For example, `123,456` will result in `123456`, `[1,2],3` will result in `[1,2,3]`, `"test",3` will result in `["test",3]`.
 
 ## `;` - Pair
 
