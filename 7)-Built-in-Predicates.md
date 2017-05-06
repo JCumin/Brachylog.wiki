@@ -104,8 +104,8 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `ȯ` |  | Default | 
 | `ṗ` | Prime | Default | `. = ?` is a prime number
 | `ṙ` | Random number | Default <br> 1 <br> 2 | `.` is a random number in `[0, ?]` <br> `.` is a random number in [0, 1] <br> `.` is a random number in `[A,B] = ?`
-| `ṡ` | To string | Default | `.` is the string representation of the number `?`
-| `ṫ` |  | Default | 
+| `ṡ` | Sign | Default | `.` is the sign of `?`
+| `ṫ` | To string | Default | `.` is the number `?` cast as a string
 | `ẇ` |  | Default | 
 | `ẋ` |  | Default | 
 | `ẏ` |  | Default | 
