@@ -11,7 +11,7 @@ Letters with a dot above are preconstrained variables.
 | `Ạ` | Alphabet | `"abcdefghijklmnopqrstuvwxyz"`
 | `Ḅ` | Consonants | `"bcdfghjklmnpqrstvwxyz"`
 | `Ḍ` | Consonants var | `"bcdfghjklmnpqrstvwxz"` (no `y`)
-| `Ẹ` |  | 
+| `Ẹ` | Empty string | `""`
 | `Ḥ` | Hello, World! | `"Hello, World!"`
 | `Ị` | Integers | `"0123456789"`
 | `Ḳ` |  | 
@@ -31,7 +31,7 @@ Letters with a dot above are preconstrained variables.
 | `Ḃ` |  | 
 | `Ċ` | Couple | `[I,J]`
 | `Ḋ` | Digit | Ḋ is in `0..9`
-| `Ė` |  | 
+| `Ė` | Empty list | `[]`
 | `Ḟ` |  | 
 | `Ġ` |  | 
 | `Ḣ` |  | 
