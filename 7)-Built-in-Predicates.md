@@ -26,8 +26,8 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `√` | Root | Default=2 <br> `I` | Square root <br> `I`th root
 | `⌉` | Ceil | Default=0 <br> 1 | `.` is the max of `?` <br> `. = ceil(?)`
 | `⌋` | Floor | Default=0 <br> 1 | `.` is the min of `?` <br> `. = floor(?)`
-| `⟦` | Range ascending | Default=0 <br> 1 <br> 2 | `. = [0, …, ?]` <br> `. = [1, …, ?]` <br> `. = [?⌋, ?⌉]`
-| `⟧` | Range descending | Default=0 <br> 1 <br> 2 | `. = [?, …, 0]` <br> `. = [?, …, 1]` <br> `. = [?⌉, ?⌋]`  
+| `⟦` | Range ascending | Default=0 <br> 1 <br> 2 <br> 3 <br> 4 <br> 5 <br> 6 | `. = [0, …, ?]` <br> `. = [1, …, ?]` <br> `. = [?⌋, …, ?⌉]` <br> `. = [?⌋, …, ?⌉ - 1]` <br> `. = [?⌋ + 1, …, ?⌉]` <br> `. = [0, …, ? - 1]` <br> `. = [1, …, ? - 1]`
+| `⟧` | Range descending | Default=0 <br> 1 <br> 2 <br> 3 <br> 4 <br> 5 <br> 6 | `. = [?, …, 0]` <br> `. = [?, …, 1]` <br> `. = [?⌉, …, ?⌋]` <br> `. = [?⌉ - 1, …, ?⌋]` <br> `. = [?⌉, …, ?⌋ + 1]` `. = [? - 1, …, 0]` <br> `. = [? - 1, …, 1]`
 | `ℕ` | Natural integer | Default=0 <br> `I` | `? = . ≥ 0` <br> `? = . ≥ I`
 | `ℤ` | Integer | Default <br> `I` | `? = .` is any integer <br> `? = . ≤ -I`
 | `ℝ` | Float | Default <br> `I` | `? = .` is a float <br> Convert `?` from int to float `.`
