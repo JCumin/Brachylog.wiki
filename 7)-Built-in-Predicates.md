@@ -57,7 +57,7 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `i` |  | Default | 
 | `j` | Juxtapose | Default=2 <br> `I` | `.` is `?` concatenated with `?` <br> `.` is `?` concatenated `I` times
 | `k` | Knife | Default=1 <br> `I` | `. = ?` minus the tail <br> `. = ?` minus the last `I` elements
-| `l` | Length | Default=0 | `.` is the length of `?`
+| `l` | Length | Default <br> `I` | `.` is the length of `?` <br> `. = ?` has length `I`
 | `m` |  | Default | 
 | `n` |  | Default | 
 | `o` | Order | Default=0 <br> 1 | `.` is `?` sorted in ascending order <br> `.` is `?` sorted in descending order
