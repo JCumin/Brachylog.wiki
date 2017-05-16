@@ -99,7 +99,7 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `ḟ` | Factorial | Default | `.` is the factorial of `?` 
 | `ġ` |  | Default | 
 | `ḣ` |  | Default | 
-| `ṁ` |  | Default | 
+| `ṁ` |  | Default <br> `I` | `. = ?` is a square matrix <br> `. = ?` is a `I×I` matrix
 | `ṅ` | Negate | Default | `. = -I`
 | `ȯ` |  | Default | 
 | `ṗ` | Prime | Default | `. = ?` is a prime number
