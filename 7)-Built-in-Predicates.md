@@ -97,7 +97,7 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `ḋ` | Prime decomposition | Default | `.` is the list of prime factors of `?`
 | `ė` |  | Default | 
 | `ḟ` | Factorial | Default | `.` is the factorial of `?` 
-| `ġ` |  | Default <br><br> `I`<br> | `.` is `?` splitted into groups of equal length (except maybe the last one) <br> `.` is `?` splitted into groups of length `I` (except maybe the last one)
+| `ġ` |  | Default <br><br> `I`<br><br> | `.` is `?` splitted into groups of equal length (except maybe the last one) <br> `.` is `?` splitted into groups of length `I` (except maybe the last one)
 | `ḣ` |  | Default | 
 | `ṁ` | Matrix | Default <br> `I` | `. = ?` is a square matrix <br> `. = ?` is a `I×I` matrix
 | `ṅ` | Negate | Default | `. = -I`
