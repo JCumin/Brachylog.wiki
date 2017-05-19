@@ -32,4 +32,4 @@ For example, the code `pᶠ⁴²` can be read as *"find the first 42 permutation
 | `ʷ` |  | Default | 
 | `ˣ` |  | Default | 
 | `ʸ` |  | Default | 
-| `ᶻ` | Zip | Default <br> 0 <br> 1 <br> 2 | Zip the input with the result of `ᵐ` on the pred. <br> Zip the input with the result of `ᶠ` on the pred.
+| `ᶻ` | Zip | Default <br> 0 <br> 1 <br> 2 | Zip the input with the result of `ᵐ` on the pred. <br> Zip the input with the result of `ᶠ` on the pred. <br> Zip the result of `ᵐ` on the pred. with the input <br> Zip the result of `ᶠ` on the pred. with the input
