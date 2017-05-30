@@ -11,7 +11,7 @@ For example, the code `pᶠ⁴²` can be read as *"find the first 42 permutation
 | `ᵃ` | Accumulate | Default = 1 <br> `I` | Same as `ⁱ` but the Input at each step is the list of accumulated results.
 | `ᵇ` |  | Default | 
 | `ᶜ` | Count | Default = 0 <br> 1 | Count all outputs of the predicate for `?` <br> Count all unique outputs of the predicate for `?`
-| `ᵈ` | Declare | Default <br> 0 <br> 1 <br> 2 | `? = [A,B], . = B`, call the pred. with `A` as input and `B` as output
+| `ᵈ` | Declare | Default <br> 0 <br> 1 <br> 2 | `? = [A,B], . = B`, call the pred. with `A` as input and `B` as output <br><br> `? = . = [A,B]`, call the pred. with `A` as input and `B` as output <br><br>
 | `ᵉ` |  | Default | 
 | `ᶠ` | Find | Default <br> `I` | Find all outputs of the predicate for `?` <br> Find the first `I` outputs of the predicate for `?`
 | `ᵍ` | Group by | Default | Groups elements of `?` together into `.` if they generate the same output to the predicate.
