@@ -71,7 +71,7 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `w` | Write | Default=0 <br> 1 | Write `?` to `STDOUT`. `.` ignored <br> `? = [A,B]`, write `A` with [format](http://www.swi-prolog.org/pldoc/man?predicate=format/2) `B`
 | `x` | Xterminate | Default=0 | `? = [H\|T]`, `.` is `H` with elements of `T` removed
 | `y` |  | Default | 
-| `z` | Zip | Default <br> 0 <br> 1 | `.` is elements of `?` zipped together (cycles) <br> Same as Default but stops at the shortest element <br> Same as default but does not cycle
+| `z` | Zip | Default <br><br> 0 <br><br> 1 <br><br> | `.` is elements of `?` zipped together, cycles on elements shorter than the longest one <br> `.` is elements of `?` zipped together, stops once the shortest element is depleted <br> `.` is elements of `?` zipped together, does not cycle on short elements
 | `ạ` | To codes | Default | `.` is the list of char codes of string `?`
 | `ḅ` | Blocks | Default | `.` concatenated is `?`. All elements  of elements of `.` are equal 
 | `ḍ` | Dichotomize | Default=2 <br> `I` | `.` is `?` splitted in half <br> `.` is `?` splitted in `I` equal parts
