@@ -54,7 +54,7 @@ A lack of subscript means that the predicate uses its default behavior (which ma
 | `f` | Factors | Default | `.` is the list of factors of `?`
 | `g` | Group | Default=1 <br> `I` | `. = [?]` <br> `. = […[?]…]` (nested `I` times)
 | `h` | Head | Default=1 | `.` is the first element of `?`
-| `i` | Index | Default <br> 1 | `. = [E,I]`, `E` is the `I`th element of `?` (0 indexed)<br> 
+| `i` | Index | Default <br> 1 | `. = [E,I]`, `E` is the `I`th element of `?` <br> Same as default but 1-indexed
 | `j` | Juxtapose | Default=2 <br> `I` | `.` is `?` concatenated with `?` <br> `.` is `?` concatenated `I` times
 | `k` | Knife | Default=1 <br> `I` | `. = ?` minus the tail <br> `. = ?` minus the last `I` elements
 | `l` | Length | Default <br> `I` | `.` is the length of `?` <br> `. = ?` has length `I`
