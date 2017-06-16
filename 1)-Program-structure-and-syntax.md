@@ -29,6 +29,6 @@ In a rule definition, things get processed from left to right and each built-in 
 
      b↔
 
-As said before, the Input is implicitely available at the beginning of a rule. Thus, the built-in predicate `b - Behead ` will use the Input of the rule as its own input. There is no variable between `b` and `↔ - Reverse`, therefore an implicit one is used as output for `b`, and reused as input for `↔`. The Output is implicitely the last variable of at the end of a rule, therefore `↔` will use the Output of this rule as its own Output.
+As said before, the Input is implicitely available at the beginning of a rule. Thus, the built-in predicate `b - Behead ` will use the Input of the rule as its own input. There is no variable between `b` and `↔ - Reverse`, therefore an implicit one is used as output for `b`, and reused as input for `↔`. The Output is implicitely the last variable at the end of a rule, therefore `↔` will use the Output of this rule as its own Output.
 
-Overall, this predicate will be satisfied if and only if an implicit variable can be unified with the Input minus its first element, and then the Output can be unified with the reverse of this implicit variable. This predicate will return `false`otherwise.
+Overall, this predicate will be satisfied if and only if an implicit variable can be unified with the Input minus its first element, and then the Output can be unified with the reverse of this implicit variable. This predicate will fail otherwise (and the interpreter print `false.`).
