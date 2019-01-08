@@ -11,7 +11,7 @@ Sandwiches are a composition of 2 predicates `a` and `b`. It gets translated as 
 
     ⟨ab⟩    ->   {[I,J]∧Ia.bJ∧}
 
-Example usage (input `[]`): find a permutation of `I`
+Example usage: find a permutation of a string that begins with a certain letter: `⟨ph⟩`](https://tio.run/##SypKTM6ozMlPN/r//9H8FQUZj@av/P8/WqkktbhESUcpVSn2fxQA)
 
 ## `⟨abc⟩` - Forks
 
@@ -19,6 +19,4 @@ Forks are compositions of 3 predicates `a`, `b` and `c`. It gets translated as s
 
     ⟨abc⟩   ->   {aI&cJ∧I;Jb}
 
-Example usage: average of a list of integers
-
-    <a href=https://tio.run/##SypKTM6ozMlPN/r//9H8Fdr6OY/mr/z/P9pQx0jHWMck9n8UAA>⟨+/l⟩</a>
+Example usage: [average of a list of integers: `⟨+/l⟩`](https://tio.run/##SypKTM6ozMlPN/r//9H8Fdr6OY/mr/z/P9pQx0jHWMck9n8UAA)
