@@ -21,4 +21,4 @@ Forks are compositions of 3 predicates `a`, `b` and `c`. It gets translated as s
 
 Example usage: average of a list of integers
 
-    [⟨+/l⟩](https://tio.run/##SypKTM6ozMlPN/r//9H8Fdr6OY/mr/z/P9pQx0jHWMck9n8UAA)
+    <a href=https://tio.run/##SypKTM6ozMlPN/r//9H8Fdr6OY/mr/z/P9pQx0jHWMck9n8UAA>⟨+/l⟩</a>
