@@ -8,7 +8,7 @@ One can define and call a predicate directly inside another predicate using curv
     predicate2
     ...
 
-As you can see, since the inline predicate appears before the predicate on the second line, it has a smaller number.
+As you can see, since the inline predicate appears before the predicate on the second line, it has a smaller index.
 
 Multiple rules can be written inside an inline predicate just like normal predicates. Inline predicates can contain other inline predicates.
 
