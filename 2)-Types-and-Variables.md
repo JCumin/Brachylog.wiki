@@ -6,9 +6,17 @@ Any string of uppercase latin letters is a variable identifier, initially not un
 
 `?` and `.` are special variables which are the Input and the Output of the current rule they are in.
 
-<s>The input `?` can take *subscripts* (like built-in predicates). `?₍` is the first element of the Input. `?₎` is the last element of the Input. `?₄₂` for example is the 42th element of the Input.</s> => **This has been reverted due to a bug**
-
 Variables can be unified by using them as inputs or outputs to predicates or by direcly unifying them with other variables. For example, `I J` will unify `I` with `J` (or fail if they cannot be unified).
+
+###Global variables
+
+Any variable with a following superscript is a global variables, which is shared between all predicates. For example, `I⁰` is a global variable and the program `"Hello, World!"I⁰∧{I⁰w}` will write `"Hello, World!"`, even though no input is passed to predicate 1.
+
+The input and output variables can also be superscripted. They will act like normal global variables and will not be linked in any way to the predicate's local input or output.
+
+Constraint variables (uppercase letters with a dot above them) can also be superscripted. They will act like normal global variables but will be constrained like they would if they were not superscripted. For example, `Ḋ¹` is a globally shared variable name which is constrained to be a digit.
+
+String constants (uppercase letters with a dot below them) cannot be superscripted (they are constants, so this would be pointless).
 
 ## Lists
 
