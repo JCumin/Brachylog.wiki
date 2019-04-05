@@ -8,7 +8,7 @@ Any string of uppercase latin letters is a variable identifier, initially not un
 
 Variables can be unified by using them as inputs or outputs to predicates or by direcly unifying them with other variables. For example, `I J` will unify `I` with `J` (or fail if they cannot be unified).
 
-###Global variables
+### Global variables
 
 Any variable with a following superscript is a global variables, which is shared between all predicates. For example, `I⁰` is a global variable and the program `"Hello, World!"I⁰∧{I⁰w}` will write `"Hello, World!"`, even though no input is passed to predicate 1.
 
