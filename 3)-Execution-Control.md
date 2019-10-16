@@ -24,7 +24,7 @@ As its name suggests, `∨` is used to denote logical or. Unlike `|` (to create 
 
 ## `( )` - Parentheses
 
-Parentheses are used to group logical assertions together. The variable preceeding the opening parenthesis is implicitly available after it.
+Parentheses are used to group logical assertions together. The variable preceeding the opening parenthesis is implicitly available after that opening parenthesis. The last variable before the closing parenthesis is implicitly available after that closing parenthesis.
 
 ## `⊥` - Backtrack
 
